@@ -1,0 +1,49 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "repository": "vinaynaidu34-coder/civilization-archive",
+  "manifest_version": "0.1.0",
+  "generated_date": "2026-12-09",
+  "current_baseline": {
+    "edition": "Consolidated Recovery Edition 1.0",
+    "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
+    "physical_pages": 102,
+    "represented_chapter_positions": 155,
+    "known_qa_gaps": [
+      "Editable historical consolidated master not yet recovered",
+      "Malformed source inventory layout",
+      "Page-numbered contents and PDF bookmarks incomplete",
+      "Chapter-level provenance reconciliation incomplete",
+      "Technical claim-to-source mapping incomplete",
+      "Operational completeness and safety audit incomplete",
+      "Baseline PDF and original source materials not yet committed to this repository"
+    ]
+  },
+  "provenance_policy": {
+    "original": "ORIGINAL",
+    "recovered_conversation": "RECOVERED_CONVERSATION",
+    "recovered_generated_artifact": "RECOVERED_GENERATED_ARTIFACT",
+    "reconstructed": "RECONSTRUCTED",
+    "editorial": "EDITORIAL"
+  },
+  "preservation_requirements": [
+    "Never overwrite prior editions",
+    "Create editable master and standalone PDF for every batch",
+    "Create chapter-level provenance metadata",
+    "Generate and verify SHA-256 checksums",
+    "Update cumulative index and recovery manifest",
+    "Retain open gaps and revision history",
+    "Never claim specialist validation unless performed"
+  ],
+  "next_batch": {
+    "id": "012",
+    "title": "Thermal Engineering, Heat Transfer and Industrial Process Systems",
+    "status": "ON_HOLD_PENDING_RECOVERY_QA"
+  },
+  "repository_setup": {
+    "initialized": true,
+    "baseline_pdf_uploaded": false,
+    "original_v0_1_uploaded": false,
+    "historical_sources_uploaded": false,
+    "cumulative_edition_deployed": false
+  }
+}
