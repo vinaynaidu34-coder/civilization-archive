@@ -1,7 +1,7 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.1.0",
+  "manifest_version": "0.1.1",
   "generated_date": "2026-12-09",
   "current_baseline": {
     "edition": "Consolidated Recovery Edition 1.0",
@@ -15,7 +15,7 @@
       "Chapter-level provenance reconciliation incomplete",
       "Technical claim-to-source mapping incomplete",
       "Operational completeness and safety audit incomplete",
-      "Baseline PDF and original source materials not yet committed to this repository"
+      "Baseline PDF binaries are preserved in the owner's ChatGPT Library but not yet committed to GitHub"
     ]
   },
   "provenance_policy": {
@@ -37,32 +37,49 @@
   "next_batch": {
     "id": "012",
     "title": "Thermal Engineering, Heat Transfer and Industrial Process Systems",
-    "status": "ON_HOLD_PENDING_RECOVERY_QA_AND_SOURCE_MIGRATION"
+    "status": "ON_HOLD_PENDING_RECOVERY_QA_AND_SOURCE_RECONCILIATION"
   },
   "repository_setup": {
     "initialized": true,
     "baseline_pdf_materialized_locally": true,
-    "baseline_pdf_uploaded": false,
+    "baseline_pdf_uploaded_to_github": false,
+    "baseline_pdf_uploaded_to_chatgpt_library": true,
     "baseline_pdf_sha256": "d9f296376f4efcd2df7f9b8aacdaebea3f94158b239c83108ab7c7b692340675",
     "original_v0_1_materialized_locally": true,
-    "original_v0_1_uploaded": false,
+    "original_v0_1_uploaded_to_github": false,
+    "original_v0_1_uploaded_to_chatgpt_library": true,
     "original_v0_1_sha256": "e93bb2661b2cf4f129c572948acf2685983c6911717c9ba069d685cbca228857",
     "historical_export_materialized_locally": true,
-    "historical_export_uploaded": false,
+    "historical_export_uploaded_to_github": false,
     "historical_export_size_bytes": 194527384,
     "archive_related_conversations_identified": [
       "Archive civilization guide",
       "Civilization Archive Batch"
     ],
+    "selective_transcripts_extracted": true,
+    "selective_transcripts_uploaded_to_chatgpt_library": true,
+    "transcripts": [
+      {
+        "conversation": "Archive civilization guide",
+        "message_count": 13,
+        "sha256": "fa7135df85f9b79de45095134b88a00f715b70679325c7ebc8795d2ecf681a04",
+        "library_path": "/Intelligent Civilization Archive/Migration Sources/archive_civilization_guide.md"
+      },
+      {
+        "conversation": "Civilization Archive Batch",
+        "message_count": 10,
+        "sha256": "0c7f341848b83ae429b4111b3a7bdf04e3913216caf9c26e4f044a9b6cf9822f",
+        "library_path": "/Intelligent Civilization Archive/Migration Sources/civilization_archive_batch.md"
+      }
+    ],
     "master_index_committed": true,
     "migration_record_committed": true,
     "cumulative_edition_deployed": false
   },
-  "migration_run": "2026-12-09-priority-intake",
+  "migration_run": "2026-12-09-priority-intake-2",
   "current_migration_gaps": [
-    "Baseline PDF binaries not yet committed; local hashes recorded",
-    "Original v0.1 binary not yet committed; local hash recorded",
-    "Historical export not yet selectively extracted and migrated",
+    "PDF and transcript binaries are in ChatGPT Library but not yet in GitHub repository",
+    "Historical export contains additional binary artifacts not yet inventoried and selectively matched to chapters",
     "Chapter titles and source locators not yet reconciled in 155-entry index",
     "Editable derivative master not yet generated",
     "Technical-source and operational completeness QA outstanding"
