@@ -37,13 +37,34 @@
   "next_batch": {
     "id": "012",
     "title": "Thermal Engineering, Heat Transfer and Industrial Process Systems",
-    "status": "ON_HOLD_PENDING_RECOVERY_QA"
+    "status": "ON_HOLD_PENDING_RECOVERY_QA_AND_SOURCE_MIGRATION"
   },
   "repository_setup": {
     "initialized": true,
+    "baseline_pdf_materialized_locally": true,
     "baseline_pdf_uploaded": false,
+    "baseline_pdf_sha256": "d9f296376f4efcd2df7f9b8aacdaebea3f94158b239c83108ab7c7b692340675",
+    "original_v0_1_materialized_locally": true,
     "original_v0_1_uploaded": false,
-    "historical_sources_uploaded": false,
+    "original_v0_1_sha256": "e93bb2661b2cf4f129c572948acf2685983c6911717c9ba069d685cbca228857",
+    "historical_export_materialized_locally": true,
+    "historical_export_uploaded": false,
+    "historical_export_size_bytes": 194527384,
+    "archive_related_conversations_identified": [
+      "Archive civilization guide",
+      "Civilization Archive Batch"
+    ],
+    "master_index_committed": true,
+    "migration_record_committed": true,
     "cumulative_edition_deployed": false
-  }
+  },
+  "migration_run": "2026-12-09-priority-intake",
+  "current_migration_gaps": [
+    "Baseline PDF binaries not yet committed; local hashes recorded",
+    "Original v0.1 binary not yet committed; local hash recorded",
+    "Historical export not yet selectively extracted and migrated",
+    "Chapter titles and source locators not yet reconciled in 155-entry index",
+    "Editable derivative master not yet generated",
+    "Technical-source and operational completeness QA outstanding"
+  ]
 }
