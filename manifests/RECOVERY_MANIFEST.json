@@ -83,5 +83,28 @@
     "Chapter titles and source locators not yet reconciled in 155-entry index",
     "Editable derivative master not yet generated",
     "Technical-source and operational completeness QA outstanding"
+  ],
+  "version": "0.1.2",
+  "last_updated": "2026-12-10",
+  "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
+  "batch_012_status": "ON_HOLD_PENDING_SOURCE_RECONCILIATION_AND_TECHNICAL_QA",
+  "qa_2026_12_10": {
+    "report": "qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md",
+    "chapter_heading_scan": "155 headings including six preserved in original facsimile; chapters 7-155 unique and present",
+    "facsimile_check": "7 of 7 original v0.1 pages pixel-identical to consolidated physical pages 8-14 at 72 dpi",
+    "uri_annotations": 29,
+    "outstanding": [
+      "chapter-level provenance",
+      "claim-to-source mapping",
+      "page 2 source inventory repair",
+      "page 99 visual/context review",
+      "page-numbered TOC and bookmarks",
+      "chapter-level operational and safety acceptance matrix",
+      "editable master source reconciliation"
+    ],
+    "independent_specialist_validation": false
+  },
+  "notes": [
+    "2026-12-10 QA: structural chapter heading coverage and v0.1 facsimile preservation verified; publication gate failed on provenance granularity, navigation, malformed inventory, technical-source mapping, and operational/safety completeness. See qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md."
   ]
 }
