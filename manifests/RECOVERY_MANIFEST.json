@@ -84,7 +84,7 @@
     "Editable derivative master not yet generated",
     "Technical-source and operational completeness QA outstanding"
   ],
-  "version": "0.1.3",
+  "version": "0.1.4",
   "last_updated": "2026-12-11",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "batch_012_status": "ON_HOLD_PENDING_CHAPTER_LEVEL_SOURCE_RECONCILIATION_AND_TECHNICAL_QA",
@@ -148,5 +148,81 @@
     ],
     "recovery_package_library_path": "/Intelligent Civilization Archive/Migration Sources/ICA_Source_Reconciliation_Package_2026-12-11.zip"
   },
-  "publication_status": "NOT_APPROVED"
+  "publication_status": "NOT_APPROVED",
+  "provenance_reconciliation": {
+    "status": "BATCH_LEVEL_SOURCE_EVIDENCE_LOCATED_CHAPTER_LEVEL_COMPARISON_PENDING",
+    "ranges": [
+      {
+        "chapters": "1-6",
+        "classification": "ORIGINAL_FACSIMILE",
+        "source": "Intelligent_Civilization_Archive_v0.1.pdf",
+        "verification": "7/7 pages pixel-identical within Recovery Edition 1.0"
+      },
+      {
+        "chapters": "7-18",
+        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
+        "source": "Batch 002 mathematics report",
+        "conversation_id": "6b0703ab-8fe0-83e9-b747-8506220fdecd",
+        "verification": "Report located; chapter-by-chapter comparison pending"
+      },
+      {
+        "chapters": "19-31",
+        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
+        "source": "Batch 003 physics report",
+        "conversation_id": "6b0703ab-8fe0-83e9-b747-8506220fdecd",
+        "verification": "Report located; chapter-by-chapter comparison pending"
+      },
+      {
+        "chapters": "32-50",
+        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
+        "source": "Batch 004 chemistry report",
+        "conversation_id": "6b0703ab-8fe0-83e9-b747-8506220fdecd",
+        "verification": "Report located; chapter-by-chapter comparison pending"
+      },
+      {
+        "chapters": "51-64",
+        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
+        "source": "Batch 005 biology report embedded in coverage-matrix assistant message",
+        "conversation_id": "6b0703ab-8fe0-83e9-b747-8506220fdecd",
+        "verification": "Report located; chapter-by-chapter comparison pending"
+      },
+      {
+        "chapters": "65-79",
+        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
+        "source": "Batch 006 agriculture report",
+        "conversation_id": "6b0b4106-9598-83e9-a703-53bbb8a178ee",
+        "verification": "Report located; chapter-by-chapter comparison pending"
+      },
+      {
+        "chapters": "80-94",
+        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
+        "source": "Batch 007 water and sanitation report",
+        "conversation_id": "6b0b4106-9598-83e9-a703-53bbb8a178ee",
+        "verification": "Report located; chapter-by-chapter comparison pending"
+      },
+      {
+        "chapters": "95-125",
+        "classification": "RECONSTRUCTED",
+        "source": "Chapter maps/archive history",
+        "verification": "Original full reports not located in supplied export"
+      },
+      {
+        "chapters": "126-155",
+        "classification": "RECOVERED_GENERATED_ARTIFACT_TEXT",
+        "source": "Generated v0.10/v0.11 PDFs per archive record",
+        "verification": "Not original editable manuscript recovery; standalone PDFs not located in supplied export"
+      }
+    ],
+    "important_caveat": "Batch-level source evidence does not prove every consolidated chapter is verbatim or complete. Do not mark final recovered status until chapter-level comparison is recorded."
+  },
+  "qa_addendum_2026_12_11": {
+    "path": "qa/RECOVERY_QA_ADDENDUM_2026-12-11.md",
+    "library_paths": [
+      "/Intelligent Civilization Archive/QA/ICA_Recovery_QA_Addendum_2026-12-11.md",
+      "/Intelligent Civilization Archive/QA/ICA_Recovery_QA_Addendum_2026-12-11.pdf"
+    ],
+    "recovery_package_library_path": "/Intelligent Civilization Archive/Migration Sources/ICA_Source_Reconciliation_Package_2026-12-11.zip",
+    "disposition": "NOT_APPROVED_FOR_PUBLICATION",
+    "batch_012_status": "ON_HOLD"
+  }
 }
