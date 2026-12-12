@@ -1712,5 +1712,8 @@
       "notes": "Recovered from generated PDF artifacts; not equivalent to original manuscript recovery."
     }
   ],
-  "note": "This is a migration index, not a claim that all chapter content has been independently revalidated. Titles and detailed source locators must be reconciled from source materials."
+  "note": "This is a migration index, not a claim that all chapter content has been independently revalidated. Titles and detailed source locators must be reconciled from source materials.",
+  "last_updated": "2026-12-12",
+  "provenance_status": "PARTIAL_CHAPTER_LEVEL_SCREENING_ONLY",
+  "provenance_correction": "Batch 005 is located; do not classify Chapters 51-64 as source-missing. Chapters 7-50 remain reconstructed with batch-level report evidence until full chapter sources are mapped."
 }
