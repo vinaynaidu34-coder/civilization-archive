@@ -1,7 +1,7 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.1.1",
+  "manifest_version": "0.1.5",
   "generated_date": "2026-12-09",
   "current_baseline": {
     "edition": "Consolidated Recovery Edition 1.0",
@@ -84,10 +84,10 @@
     "Editable derivative master not yet generated",
     "Technical-source and operational completeness QA outstanding"
   ],
-  "version": "0.1.4",
-  "last_updated": "2026-12-11",
+  "version": "0.1.5",
+  "last_updated": "2026-12-12",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
-  "batch_012_status": "ON_HOLD_PENDING_CHAPTER_LEVEL_SOURCE_RECONCILIATION_AND_TECHNICAL_QA",
+  "batch_012_status": "ON_HOLD_PENDING_MANUAL_RECONCILIATION_AND_TECHNICAL_SAFETY_QA",
   "qa_2026_12_10": {
     "report": "qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md",
     "chapter_heading_scan": "155 headings including six preserved in original facsimile; chapters 7-155 unique and present",
@@ -105,10 +105,11 @@
     "independent_specialist_validation": false
   },
   "notes": [
-    "2026-12-10 QA: structural chapter heading coverage and v0.1 facsimile preservation verified; publication gate failed on provenance granularity, navigation, malformed inventory, technical-source mapping, and operational/safety completeness. See qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md."
+    "2026-12-10 QA: structural chapter heading coverage and v0.1 facsimile preservation verified; publication gate failed on provenance granularity, navigation, malformed inventory, technical-source mapping, and operational/safety completeness. See qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md.",
+    "2026-12-12: Corrected prior Batch 005 absence claim; located Batch 005 full report. Preliminary chapter lexical screen: 44 source sections located for Chapters 51-94; 40 high-similarity screens, four manual reviews (64,65,79,94). Chapters 7-50 retain reconstructed status with batch-level report evidence. See QA addendum and matrix."
   ],
   "source_reconciliation": {
-    "status": "PARTIAL",
+    "status": "PARTIAL_CHAPTER_LEVEL_SCREENING",
     "export_conversations_reviewed": 50,
     "archive_specific_conversations": [
       {
@@ -129,13 +130,13 @@
       "Batch 002",
       "Batch 003",
       "Batch 004",
+      "Batch 005",
       "Batch 006",
       "Batch 007",
       "archive coverage matrix",
       "cumulative PDF preservation decision"
     ],
     "reports_not_located_in_this_export": [
-      "Batch 005",
       "Batch 008",
       "Batch 009",
       "Batch 010",
@@ -146,74 +147,73 @@
       "sources/RECONCILIATION_REPORT_2026-12-11.md",
       "sources/HISTORICAL_CONVERSATION_REGISTER.md"
     ],
-    "recovery_package_library_path": "/Intelligent Civilization Archive/Migration Sources/ICA_Source_Reconciliation_Package_2026-12-11.zip"
+    "recovery_package_library_path": "/Intelligent Civilization Archive/Migration Sources/ICA_Source_Reconciliation_Package_2026-12-11.zip",
+    "correction_2026_12_12": "Batch 005 was located in archive-civilization-guide.md, timestamp 2026-11-28T14:15:18.278097+00:00. This supersedes the 2026-12-11 statement that Batch 005 was absent."
   },
   "publication_status": "NOT_APPROVED",
   "provenance_reconciliation": {
-    "status": "BATCH_LEVEL_SOURCE_EVIDENCE_LOCATED_CHAPTER_LEVEL_COMPARISON_PENDING",
+    "status": "PARTIAL_CHAPTER_LEVEL_LEXICAL_SCREENING_ONLY",
     "ranges": [
       {
         "chapters": "1-6",
         "classification": "ORIGINAL_FACSIMILE",
-        "source": "Intelligent_Civilization_Archive_v0.1.pdf",
-        "verification": "7/7 pages pixel-identical within Recovery Edition 1.0"
+        "verification": "7/7 pages pixel-identical to original v0.1 at 72 dpi"
       },
       {
         "chapters": "7-18",
-        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
-        "source": "Batch 002 mathematics report",
-        "conversation_id": "6b0703ab-8fe0-83e9-b747-8506220fdecd",
-        "verification": "Report located; chapter-by-chapter comparison pending"
+        "classification": "RECONSTRUCTED_WITH_BATCH_REPORT_EVIDENCE",
+        "source": "Batch 002 report",
+        "verification": "No one-to-one full chapter source section located"
       },
       {
         "chapters": "19-31",
-        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
-        "source": "Batch 003 physics report",
-        "conversation_id": "6b0703ab-8fe0-83e9-b747-8506220fdecd",
-        "verification": "Report located; chapter-by-chapter comparison pending"
+        "classification": "RECONSTRUCTED_WITH_BATCH_REPORT_EVIDENCE",
+        "source": "Batch 003 report",
+        "verification": "No one-to-one full chapter source section located"
       },
       {
         "chapters": "32-50",
-        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
-        "source": "Batch 004 chemistry report",
-        "conversation_id": "6b0703ab-8fe0-83e9-b747-8506220fdecd",
-        "verification": "Report located; chapter-by-chapter comparison pending"
+        "classification": "RECONSTRUCTED_WITH_BATCH_REPORT_EVIDENCE",
+        "source": "Batch 004 report",
+        "verification": "No one-to-one full chapter source section located"
       },
       {
         "chapters": "51-64",
-        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
-        "source": "Batch 005 biology report embedded in coverage-matrix assistant message",
-        "conversation_id": "6b0703ab-8fe0-83e9-b747-8506220fdecd",
-        "verification": "Report located; chapter-by-chapter comparison pending"
+        "classification": "SOURCE_LOCATED_CHAPTER_MATCH_PENDING",
+        "source": "Batch 005 report",
+        "verification": "Located; preliminary lexical comparison; Chapter 64 manual review"
       },
       {
         "chapters": "65-79",
-        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
-        "source": "Batch 006 agriculture report",
-        "conversation_id": "6b0b4106-9598-83e9-a703-53bbb8a178ee",
-        "verification": "Report located; chapter-by-chapter comparison pending"
+        "classification": "SOURCE_LOCATED_CHAPTER_MATCH_PRELIMINARY",
+        "source": "Batch 006 report",
+        "verification": "High lexical correspondence for most; Chapters 65 and 79 manual review"
       },
       {
         "chapters": "80-94",
-        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED",
-        "source": "Batch 007 water and sanitation report",
-        "conversation_id": "6b0b4106-9598-83e9-a703-53bbb8a178ee",
-        "verification": "Report located; chapter-by-chapter comparison pending"
+        "classification": "SOURCE_LOCATED_CHAPTER_MATCH_PRELIMINARY",
+        "source": "Batch 007 report",
+        "verification": "High lexical correspondence for most; Chapter 94 manual review"
       },
       {
         "chapters": "95-125",
         "classification": "RECONSTRUCTED",
-        "source": "Chapter maps/archive history",
-        "verification": "Original full reports not located in supplied export"
+        "verification": "Full original chapter reports not located"
       },
       {
         "chapters": "126-155",
         "classification": "RECOVERED_GENERATED_ARTIFACT_TEXT",
-        "source": "Generated v0.10/v0.11 PDFs per archive record",
-        "verification": "Not original editable manuscript recovery; standalone PDFs not located in supplied export"
+        "verification": "Generated PDF text lineage only; not original editable manuscripts"
       }
     ],
-    "important_caveat": "Batch-level source evidence does not prove every consolidated chapter is verbatim or complete. Do not mark final recovered status until chapter-level comparison is recorded."
+    "screening_summary": {
+      "chapters_7_94": 88,
+      "chapter_source_sections_located": 44,
+      "high_similarity_screen": 40,
+      "manual_review": 4,
+      "metric": "Token-sequence similarity; not semantic or technical validation"
+    },
+    "caveat": "Do not upgrade to final recovered status until chapter-level source locators, exactness, omissions, and editorial deltas are reviewed."
   },
   "qa_addendum_2026_12_11": {
     "path": "qa/RECOVERY_QA_ADDENDUM_2026-12-11.md",
@@ -224,5 +224,13 @@
     "recovery_package_library_path": "/Intelligent Civilization Archive/Migration Sources/ICA_Source_Reconciliation_Package_2026-12-11.zip",
     "disposition": "NOT_APPROVED_FOR_PUBLICATION",
     "batch_012_status": "ON_HOLD"
+  },
+  "qa_2026_12_12": {
+    "report": "qa/RECOVERY_QA_ADDENDUM_2026-12-12.md",
+    "matrix": "sources/CHAPTER_RECONCILIATION_MATRIX_2026-12-12.md",
+    "disposition": "NOT_APPROVED_FOR_PUBLICATION",
+    "independent_specialist_validation": false,
+    "new_cumulative_pdf_generated": false,
+    "reason": "Source reconciliation, technical claim mapping, link checks, and operational/safety acceptance remain incomplete."
   }
 }
