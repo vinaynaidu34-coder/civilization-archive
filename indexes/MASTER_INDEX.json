@@ -1,6 +1,6 @@
 {
   "archive": "Intelligent Civilization Archive",
-  "index_version": "0.1.4",
+  "index_version": "0.1.5",
   "generated_date": "2026-12-13",
   "baseline_edition": "Consolidated Recovery Edition 1.0",
   "baseline_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
@@ -1727,9 +1727,9 @@
     "disposition": "RECOVERY_EDITION_1_0_NOT_APPROVED; BATCH_012_ON_HOLD"
   },
   "editable_derivative_master": {
-    "version": "0.4",
+    "version": "0.5",
     "status": "TEXT_EXTRACTED_DERIVATIVE",
-    "library_path": "/Intelligent Civilization Archive/Working Masters/ICA_Editable_Derivative_Master_v0.4.md"
+    "library_path": "/Intelligent Civilization Archive/Working Masters/ICA_Editable_Derivative_Master_v0.5.md"
   },
   "source_reconciliation_2026_12_13": {
     "chapters_screened": 44,
@@ -1745,5 +1745,10 @@
     "unique_destinations": 29,
     "confirmed_dead_links": 0,
     "claim_support_validation": "PENDING"
+  },
+  "visual_layout_audit_2026_12_13": {
+    "report": "qa/VISUAL_LAYOUT_AUDIT_2026-12-13.md",
+    "page_2": "INVENTORY_LAYOUT_DEFECT_CONFIRMED",
+    "page_99": "CONTINUATION_CONFIRMED_NO_TRUNCATION"
   }
 }
