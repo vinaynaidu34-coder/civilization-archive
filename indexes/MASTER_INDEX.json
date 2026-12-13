@@ -1,6 +1,6 @@
 {
   "archive": "Intelligent Civilization Archive",
-  "index_version": "0.1.3",
+  "index_version": "0.1.4",
   "generated_date": "2026-12-13",
   "baseline_edition": "Consolidated Recovery Edition 1.0",
   "baseline_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
@@ -1738,5 +1738,12 @@
     "report": "qa/RECOVERY_QA_METHOD_CORRECTION_2026-12-13.md",
     "matrix": "sources/CHAPTER_RECONCILIATION_MATRIX_2026-12-13_v2.md",
     "caveat": "Not technical or semantic validation."
+  },
+  "link_audit_2026_12_13": {
+    "report": "sources/LINK_DESTINATION_AUDIT_2026-12-13.md",
+    "uri_annotations": 29,
+    "unique_destinations": 29,
+    "confirmed_dead_links": 0,
+    "claim_support_validation": "PENDING"
   }
 }
