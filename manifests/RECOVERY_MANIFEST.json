@@ -1,8 +1,8 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.1.5",
-  "generated_date": "2026-12-09",
+  "manifest_version": "0.1.6",
+  "generated_date": "2026-12-13",
   "current_baseline": {
     "edition": "Consolidated Recovery Edition 1.0",
     "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
@@ -15,7 +15,9 @@
       "Chapter-level provenance reconciliation incomplete",
       "Technical claim-to-source mapping incomplete",
       "Operational completeness and safety audit incomplete",
-      "Baseline PDF binaries are preserved in the owner's ChatGPT Library but not yet committed to GitHub"
+      "Baseline PDF binaries are preserved in the owner's ChatGPT Library but not yet committed to GitHub",
+      "Chapters 64, 65, 79, and 94 have major source-to-PDF text-length discrepancies; current consolidated bodies cannot be certified as complete recovered text",
+      "Chapters 51-94 lexical screening is preliminary and does not establish semantic equivalence or technical completeness"
     ]
   },
   "provenance_policy": {
@@ -84,10 +86,10 @@
     "Editable derivative master not yet generated",
     "Technical-source and operational completeness QA outstanding"
   ],
-  "version": "0.1.5",
-  "last_updated": "2026-12-12",
+  "version": "0.1.6",
+  "last_updated": "2026-12-13",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
-  "batch_012_status": "ON_HOLD_PENDING_MANUAL_RECONCILIATION_AND_TECHNICAL_SAFETY_QA",
+  "batch_012_status": "ON_HOLD_PENDING_RESTORATION_OF_CHAPTERS_64_65_79_94_AND_TECHNICAL_SAFETY_QA",
   "qa_2026_12_10": {
     "report": "qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md",
     "chapter_heading_scan": "155 headings including six preserved in original facsimile; chapters 7-155 unique and present",
@@ -106,7 +108,8 @@
   },
   "notes": [
     "2026-12-10 QA: structural chapter heading coverage and v0.1 facsimile preservation verified; publication gate failed on provenance granularity, navigation, malformed inventory, technical-source mapping, and operational/safety completeness. See qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md.",
-    "2026-12-12: Corrected prior Batch 005 absence claim; located Batch 005 full report. Preliminary chapter lexical screen: 44 source sections located for Chapters 51-94; 40 high-similarity screens, four manual reviews (64,65,79,94). Chapters 7-50 retain reconstructed status with batch-level report evidence. See QA addendum and matrix."
+    "2026-12-12: Corrected prior Batch 005 absence claim; located Batch 005 full report. Preliminary chapter lexical screen: 44 source sections located for Chapters 51-94; 40 high-similarity screens, four manual reviews (64,65,79,94). Chapters 7-50 retain reconstructed status with batch-level report evidence. See QA addendum and matrix.",
+    "2026-12-13 corrective comparison: Chapters 64, 65, 79, and 94 have substantial source/PDF text-length discrepancies. Current consolidated bodies cannot be certified as complete recovered text. See corrective QA report."
   ],
   "source_reconciliation": {
     "status": "PARTIAL_CHAPTER_LEVEL_SCREENING",
@@ -152,48 +155,57 @@
   },
   "publication_status": "NOT_APPROVED",
   "provenance_reconciliation": {
-    "status": "PARTIAL_CHAPTER_LEVEL_LEXICAL_SCREENING_ONLY",
+    "status": "PARTIAL_LEXICAL_SCREEN_WITH_IDENTIFIED_CONTENT_GAPS",
     "ranges": [
       {
         "chapters": "1-6",
         "classification": "ORIGINAL_FACSIMILE",
-        "verification": "7/7 pages pixel-identical to original v0.1 at 72 dpi"
+        "verification": "7/7 pages pixel-identical at 72 dpi"
       },
       {
         "chapters": "7-18",
         "classification": "RECONSTRUCTED_WITH_BATCH_REPORT_EVIDENCE",
-        "source": "Batch 002 report",
-        "verification": "No one-to-one full chapter source section located"
+        "verification": "No one-to-one full chapter source section established"
       },
       {
         "chapters": "19-31",
         "classification": "RECONSTRUCTED_WITH_BATCH_REPORT_EVIDENCE",
-        "source": "Batch 003 report",
-        "verification": "No one-to-one full chapter source section located"
+        "verification": "No one-to-one full chapter source section established"
       },
       {
         "chapters": "32-50",
         "classification": "RECONSTRUCTED_WITH_BATCH_REPORT_EVIDENCE",
-        "source": "Batch 004 report",
-        "verification": "No one-to-one full chapter source section located"
+        "verification": "No one-to-one full chapter source section established"
       },
       {
-        "chapters": "51-64",
-        "classification": "SOURCE_LOCATED_CHAPTER_MATCH_PENDING",
-        "source": "Batch 005 report",
-        "verification": "Located; preliminary lexical comparison; Chapter 64 manual review"
+        "chapters": "51-63",
+        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED_PRELIMINARY_LEXICAL_MATCH",
+        "verification": "Not completeness or technical validation"
       },
       {
-        "chapters": "65-79",
-        "classification": "SOURCE_LOCATED_CHAPTER_MATCH_PRELIMINARY",
-        "source": "Batch 006 report",
-        "verification": "High lexical correspondence for most; Chapters 65 and 79 manual review"
+        "chapters": "64-65",
+        "classification": "SOURCE_LOCATED_CONSOLIDATED_TEXT_INCOMPLETE_OR_ABRIDGEMENT_UNRESOLVED",
+        "verification": "Chapter 64 PDF/source ratio 17.9%; Chapter 65 70.9%"
       },
       {
-        "chapters": "80-94",
-        "classification": "SOURCE_LOCATED_CHAPTER_MATCH_PRELIMINARY",
-        "source": "Batch 007 report",
-        "verification": "High lexical correspondence for most; Chapter 94 manual review"
+        "chapters": "66-78",
+        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED_PRELIMINARY_LEXICAL_MATCH",
+        "verification": "Not completeness or technical validation"
+      },
+      {
+        "chapters": "79",
+        "classification": "SOURCE_LOCATED_CONSOLIDATED_TEXT_INCOMPLETE",
+        "verification": "PDF/source token ratio 11.6%"
+      },
+      {
+        "chapters": "80-93",
+        "classification": "RECOVERED_CONVERSATION_SOURCE_LOCATED_PRELIMINARY_LEXICAL_MATCH",
+        "verification": "Not completeness or technical validation"
+      },
+      {
+        "chapters": "94",
+        "classification": "SOURCE_LOCATED_CONSOLIDATED_TEXT_INCOMPLETE",
+        "verification": "PDF/source token ratio 7.7%"
       },
       {
         "chapters": "95-125",
@@ -203,7 +215,7 @@
       {
         "chapters": "126-155",
         "classification": "RECOVERED_GENERATED_ARTIFACT_TEXT",
-        "verification": "Generated PDF text lineage only; not original editable manuscripts"
+        "verification": "Generated-PDF text lineage; not original editable manuscript"
       }
     ],
     "screening_summary": {
@@ -232,5 +244,36 @@
     "independent_specialist_validation": false,
     "new_cumulative_pdf_generated": false,
     "reason": "Source reconciliation, technical claim mapping, link checks, and operational/safety acceptance remain incomplete."
+  },
+  "qa_2026_12_13": {
+    "report": "qa/RECOVERY_QA_CORRECTIVE_REPORT_2026-12-13.md",
+    "source_matrix": "sources/CHAPTER_RECONCILIATION_CORRECTION_2026-12-13.md",
+    "disposition": "NOT_APPROVED_FOR_PUBLICATION",
+    "quantified_discrepancies": {
+      "64": {
+        "source_tokens": 1420,
+        "pdf_tokens": 254,
+        "pdf_to_source_ratio": 0.179
+      },
+      "65": {
+        "source_tokens": 422,
+        "pdf_tokens": 299,
+        "pdf_to_source_ratio": 0.709
+      },
+      "79": {
+        "source_tokens": 1912,
+        "pdf_tokens": 222,
+        "pdf_to_source_ratio": 0.116
+      },
+      "94": {
+        "source_tokens": 3787,
+        "pdf_tokens": 290,
+        "pdf_to_source_ratio": 0.077
+      }
+    },
+    "preliminary_lexical_matches": "Chapters 51-63, 66-78, 80-93; not completeness or technical validation",
+    "independent_specialist_validation": false,
+    "new_cumulative_pdf_generated": false,
+    "reason": "Four source-located chapters are materially abridged or incomplete in the consolidated PDF; claim-to-source and operational/safety audits remain open."
   }
 }
