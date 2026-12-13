@@ -1,7 +1,7 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.1.7",
+  "manifest_version": "0.1.8",
   "generated_date": "2026-12-13",
   "current_baseline": {
     "edition": "Consolidated Recovery Edition 1.0",
@@ -84,7 +84,7 @@
     "Editable derivative master not yet generated",
     "Technical-source and operational completeness QA outstanding"
   ],
-  "version": "0.1.7",
+  "version": "0.1.8",
   "last_updated": "2026-12-13",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "batch_012_status": "ON_HOLD_PENDING_TECHNICAL_SOURCE_AND_OPERATIONAL_SAFETY_QA",
@@ -222,6 +222,7 @@
   "qa_2026_12_13": {
     "report": "qa/RECOVERY_QA_METHOD_CORRECTION_2026-12-13.md",
     "matrix": "sources/CHAPTER_RECONCILIATION_MATRIX_2026-12-13_v2.md",
+    "matrix_json_library_path": "/Intelligent Civilization Archive/QA/ICA_Chapter_Reconciliation_Matrix_2026-12-13_v2.json",
     "disposition": "NOT_APPROVED_FOR_PUBLICATION",
     "chapters_51_94_screened": 44,
     "preliminary_visible_text_passes": 44,
@@ -231,17 +232,34 @@
       0.923,
       1.019
     ],
-    "method": "Correct chapter-boundary extraction; Markdown/DIL visible-text normalization; PDF running-label removal.",
-    "supersedes": "The initial 2026-12-13 corrective report that incorrectly included post-chapter appendices in source lengths.",
+    "method": "Correct chapter boundaries; visible-text normalization; Markdown/DIL markup and PDF running-label removal.",
+    "supersedes": "Initial 2026-12-13 discrepancy report; apparent gaps were caused by post-chapter appendix inclusion and raw markup tokenization.",
     "independent_specialist_validation": false,
     "new_cumulative_pdf_generated": false,
+    "library_paths": [
+      "/Intelligent Civilization Archive/Working Masters/ICA_Editable_Derivative_Master_v0.4.md",
+      "/Intelligent Civilization Archive/QA/ICA_Recovery_QA_Method_Correction_2026-12-13.pdf",
+      "/Intelligent Civilization Archive/QA/ICA_Recovery_QA_Method_Correction_2026-12-13.md",
+      "/Intelligent Civilization Archive/QA/ICA_Chapter_Reconciliation_Matrix_2026-12-13_v2.json",
+      "/Intelligent Civilization Archive/QA/ICA_Chapter_Reconciliation_Matrix_2026-12-13_v2.md",
+      "/Intelligent Civilization Archive/Recovery Packages/ICA_Recovery_Corrected_Package_2026-12-13.zip"
+    ],
+    "artifact_checksums": {
+      "ICA_Editable_Derivative_Master_v0.4.md": "f69531b1268664317ea95325b87027b7ea4453be78969892273a88fb065c0fa4",
+      "ICA_Recovery_QA_Method_Correction_2026-12-13.pdf": "6d8b3e7935c05aeeada55cd9c0b8ea53898c6aa855feb6d96a957a54f8d2761f",
+      "ICA_Recovery_QA_Method_Correction_2026-12-13.md": "e0424435f98d7a2d1f8b61f3cc71f7f7e6dff0b9e73f0ce803fca82568bb66ff",
+      "ICA_Chapter_Reconciliation_Matrix_2026-12-13_v2.json": "484da2e961c3124140a1ac69ab5a28bf654ed50e4e777f5e87a5e5a40fd81450",
+      "ICA_Chapter_Reconciliation_Matrix_2026-12-13_v2.md": "4693e6f4c8abbf6f3e8c97d2a507ddd981c8195cbc58b7c53d3117aed87a0d4e",
+      "ICA_Recovery_Corrected_Package_2026-12-13.zip": "697c2b887c6d6be0249b51bffd8e40818ebfba53595b7abf427a3b8668eff557"
+    },
     "remaining_gaps": [
-      "Chapters 7-50 remain reconstructed with batch-level evidence",
-      "Chapters 95-125 remain reconstructed",
-      "Chapters 126-155 remain generated-artifact text recovery",
-      "Technical claim-to-source mapping and link verification",
+      "Chapters 7-50 one-to-one source reconciliation",
+      "Chapters 95-125 reconstructed-source audit",
+      "Chapters 126-155 generated-artifact source reconciliation",
+      "Technical claim-to-source mapping and 29 URI destination checks",
       "Operational/safety acceptance matrix",
-      "TOC, pagination, bookmarks, source inventory and page-break repairs"
+      "Page 2 source inventory repair",
+      "Page-numbered contents, continuous pagination, bookmarks, and page-break review"
     ]
   },
   "qa_2026_12_13_initial_superseded": {
@@ -275,5 +293,16 @@
     "new_cumulative_pdf_generated": false,
     "reason": "Four source-located chapters are materially abridged or incomplete in the consolidated PDF; claim-to-source and operational/safety audits remain open.",
     "superseded_by": "qa/RECOVERY_QA_METHOD_CORRECTION_2026-12-13.md"
+  },
+  "initial_false_discrepancy_report": {
+    "path": "qa/RECOVERY_QA_CORRECTIVE_REPORT_2026-12-13.md",
+    "status": "SUPERSEDED_AND_RETRACTED",
+    "reason": "Incorrect source boundary included post-chapter appendices and later messages; raw DIL markup inflated token counts."
+  },
+  "master_derivative": {
+    "version": "0.4",
+    "status": "TEXT_EXTRACTED_EDITABLE_DERIVATIVE_NOT_RECOVERED_ORIGINAL_MASTER",
+    "library_path": "/Intelligent Civilization Archive/Working Masters/ICA_Editable_Derivative_Master_v0.4.md",
+    "sha256": "f69531b1268664317ea95325b87027b7ea4453be78969892273a88fb065c0fa4"
   }
 }
