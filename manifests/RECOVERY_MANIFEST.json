@@ -1,7 +1,7 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.1.9",
+  "manifest_version": "0.2.0",
   "generated_date": "2026-12-13",
   "current_baseline": {
     "edition": "Consolidated Recovery Edition 1.0",
@@ -15,7 +15,8 @@
       "Chapter-level provenance reconciliation incomplete",
       "Technical claim-to-source mapping incomplete",
       "Operational completeness and safety audit incomplete",
-      "Baseline PDF binaries are preserved in the owner's ChatGPT Library but not yet committed to GitHub"
+      "Baseline PDF binaries are preserved in the owner's ChatGPT Library but not yet committed to GitHub",
+      "Page 99 has a verified two-line continuation and pagination inefficiency; no truncation found. Page 2 inventory layout remains malformed."
     ]
   },
   "provenance_policy": {
@@ -84,7 +85,7 @@
     "Editable derivative master not yet generated",
     "Technical-source and operational completeness QA outstanding"
   ],
-  "version": "0.1.9",
+  "version": "0.2.0",
   "last_updated": "2026-12-13",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "batch_012_status": "ON_HOLD_PENDING_TECHNICAL_SOURCE_AND_OPERATIONAL_SAFETY_QA",
@@ -242,7 +243,11 @@
       "/Intelligent Civilization Archive/QA/ICA_Recovery_QA_Method_Correction_2026-12-13.md",
       "/Intelligent Civilization Archive/QA/ICA_Chapter_Reconciliation_Matrix_2026-12-13_v2.json",
       "/Intelligent Civilization Archive/QA/ICA_Chapter_Reconciliation_Matrix_2026-12-13_v2.md",
-      "/Intelligent Civilization Archive/Recovery Packages/ICA_Recovery_Corrected_Package_2026-12-13.zip"
+      "/Intelligent Civilization Archive/Recovery Packages/ICA_Recovery_Corrected_Package_2026-12-13.zip",
+      "/Intelligent Civilization Archive/Working Masters/ICA_Editable_Derivative_Master_v0.5.md",
+      "/Intelligent Civilization Archive/QA/ICA_Visual_Layout_and_Link_Audit_Addendum_2026-12-13.pdf",
+      "/Intelligent Civilization Archive/QA/ICA_Visual_Layout_and_Link_Audit_Addendum_2026-12-13.md",
+      "/Intelligent Civilization Archive/Recovery Packages/ICA_Visual_Audit_Package_2026-12-13.zip"
     ],
     "artifact_checksums": {
       "ICA_Editable_Derivative_Master_v0.4.md": "f69531b1268664317ea95325b87027b7ea4453be78969892273a88fb065c0fa4",
@@ -250,7 +255,8 @@
       "ICA_Recovery_QA_Method_Correction_2026-12-13.md": "e0424435f98d7a2d1f8b61f3cc71f7f7e6dff0b9e73f0ce803fca82568bb66ff",
       "ICA_Chapter_Reconciliation_Matrix_2026-12-13_v2.json": "484da2e961c3124140a1ac69ab5a28bf654ed50e4e777f5e87a5e5a40fd81450",
       "ICA_Chapter_Reconciliation_Matrix_2026-12-13_v2.md": "4693e6f4c8abbf6f3e8c97d2a507ddd981c8195cbc58b7c53d3117aed87a0d4e",
-      "ICA_Recovery_Corrected_Package_2026-12-13.zip": "697c2b887c6d6be0249b51bffd8e40818ebfba53595b7abf427a3b8668eff557"
+      "ICA_Recovery_Corrected_Package_2026-12-13.zip": "697c2b887c6d6be0249b51bffd8e40818ebfba53595b7abf427a3b8668eff557",
+      "ICA_Editable_Derivative_Master_v0.5.md": "9a74464e71294bc75f91a636e75753ccf412d899823fc23bd7507fae338e4ff3"
     },
     "remaining_gaps": [
       "Chapters 7-50 one-to-one source reconciliation",
@@ -300,10 +306,11 @@
     "reason": "Incorrect source boundary included post-chapter appendices and later messages; raw DIL markup inflated token counts."
   },
   "master_derivative": {
-    "version": "0.4",
+    "version": "0.5",
     "status": "TEXT_EXTRACTED_EDITABLE_DERIVATIVE_NOT_RECOVERED_ORIGINAL_MASTER",
-    "library_path": "/Intelligent Civilization Archive/Working Masters/ICA_Editable_Derivative_Master_v0.4.md",
-    "sha256": "f69531b1268664317ea95325b87027b7ea4453be78969892273a88fb065c0fa4"
+    "library_path": "/Intelligent Civilization Archive/Working Masters/ICA_Editable_Derivative_Master_v0.5.md",
+    "sha256": "9a74464e71294bc75f91a636e75753ccf412d899823fc23bd7507fae338e4ff3",
+    "previous_version": "0.4"
   },
   "link_audit_2026_12_13": {
     "report": "sources/LINK_DESTINATION_AUDIT_2026-12-13.md",
@@ -318,5 +325,12 @@
     "confirmed_dead_links": 0,
     "caveat": "Destination accessibility only; claim-to-source support and current version/applicability audit remain pending.",
     "sha256": "a16c72db4e20f66aced1e90c81e58db9f34afab9cb583ae6beef0ab36ed4f72c"
+  },
+  "visual_qa_2026_12_13": {
+    "report": "qa/VISUAL_LAYOUT_AUDIT_2026-12-13.md",
+    "library_path": "/Intelligent Civilization Archive/QA/ICA_Visual_Layout_and_Link_Audit_Addendum_2026-12-13.pdf",
+    "page_2": "Confirmed malformed/clipped source inventory table; re-typesetting required.",
+    "page_99": "Confirmed coherent continuation of paragraph from page 98; no missing text demonstrated; page-break inefficiency only.",
+    "independent_specialist_validation": false
   }
 }
