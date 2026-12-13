@@ -1,7 +1,7 @@
 {
   "archive": "Intelligent Civilization Archive",
-  "index_version": "0.1.0",
-  "generated_date": "2026-12-09",
+  "index_version": "0.1.1",
+  "generated_date": "2026-12-13",
   "baseline_edition": "Consolidated Recovery Edition 1.0",
   "baseline_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "chapter_positions": 155,
@@ -562,10 +562,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-052",
@@ -573,10 +573,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-053",
@@ -584,10 +584,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-054",
@@ -595,10 +595,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-055",
@@ -606,10 +606,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-056",
@@ -617,10 +617,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-057",
@@ -628,10 +628,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-058",
@@ -639,10 +639,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-059",
@@ -650,10 +650,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-060",
@@ -661,10 +661,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-061",
@@ -672,10 +672,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-062",
@@ -683,10 +683,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-063",
@@ -694,32 +694,32 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-064",
       "chapter_number": 64,
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
-      "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "body_status": "SOURCE_LOCATED_BUT_CONSOLIDATED_TEXT_INCOMPLETE_OR_ABRIDGEMENT_UNRESOLVED",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "editorial_qa": "FAILED_CONTENT_RECONCILIATION_PENDING_RESTORATION",
+      "notes": "Historical source section located, but consolidated chapter is materially shorter (source 1,420 tokens; PDF 254 (17.9%)). Do not describe current PDF body as complete recovered text; restore and reconcile."
     },
     {
       "chapter_id": "ICA-CH-065",
       "chapter_number": 65,
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
-      "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "body_status": "SOURCE_LOCATED_BUT_CONSOLIDATED_TEXT_INCOMPLETE_OR_ABRIDGEMENT_UNRESOLVED",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "editorial_qa": "FAILED_CONTENT_RECONCILIATION_PENDING_RESTORATION",
+      "notes": "Historical source section located, but consolidated chapter is materially shorter (source 422 tokens; PDF 299 (70.9%)). Do not describe current PDF body as complete recovered text; restore and reconcile."
     },
     {
       "chapter_id": "ICA-CH-066",
@@ -727,10 +727,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-067",
@@ -738,10 +738,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-068",
@@ -749,10 +749,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-069",
@@ -760,10 +760,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-070",
@@ -771,10 +771,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-071",
@@ -782,10 +782,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-072",
@@ -793,10 +793,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-073",
@@ -804,10 +804,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-074",
@@ -815,10 +815,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-075",
@@ -826,10 +826,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-076",
@@ -837,10 +837,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-077",
@@ -848,10 +848,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-078",
@@ -859,21 +859,21 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-079",
       "chapter_number": 79,
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
-      "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "body_status": "SOURCE_LOCATED_BUT_CONSOLIDATED_TEXT_INCOMPLETE_OR_ABRIDGEMENT_UNRESOLVED",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "editorial_qa": "FAILED_CONTENT_RECONCILIATION_PENDING_RESTORATION",
+      "notes": "Historical source section located, but consolidated chapter is materially shorter (source 1,912 tokens; PDF 222 (11.6%)). Do not describe current PDF body as complete recovered text; restore and reconcile."
     },
     {
       "chapter_id": "ICA-CH-080",
@@ -881,10 +881,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-081",
@@ -892,10 +892,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-082",
@@ -903,10 +903,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-083",
@@ -914,10 +914,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-084",
@@ -925,10 +925,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-085",
@@ -936,10 +936,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-086",
@@ -947,10 +947,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-087",
@@ -958,10 +958,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-088",
@@ -969,10 +969,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-089",
@@ -980,10 +980,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-090",
@@ -991,10 +991,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-091",
@@ -1002,10 +1002,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-092",
@@ -1013,10 +1013,10 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-093",
@@ -1024,21 +1024,21 @@
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
       "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "notes": "Historical source section located. Preliminary lexical comparison only; this does not certify semantic equivalence, preservation of figures/tables, or technical completeness."
     },
     {
       "chapter_id": "ICA-CH-094",
       "chapter_number": 94,
       "title": null,
       "provenance": "RECOVERED_CONVERSATION",
-      "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
-      "source_reconciliation": "PENDING",
+      "body_status": "SOURCE_LOCATED_BUT_CONSOLIDATED_TEXT_INCOMPLETE_OR_ABRIDGEMENT_UNRESOLVED",
+      "source_reconciliation": "PRELIMINARY_LEXICAL_SCREEN_ONLY_NOT_COMPLETENESS_VALIDATION",
       "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Attributed to recovered conversation reports; reconcile exact source location."
+      "editorial_qa": "FAILED_CONTENT_RECONCILIATION_PENDING_RESTORATION",
+      "notes": "Historical source section located, but consolidated chapter is materially shorter (source 3,787 tokens; PDF 290 (7.7%)). Do not describe current PDF body as complete recovered text; restore and reconcile."
     },
     {
       "chapter_id": "ICA-CH-095",
@@ -1713,7 +1713,20 @@
     }
   ],
   "note": "This is a migration index, not a claim that all chapter content has been independently revalidated. Titles and detailed source locators must be reconciled from source materials.",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "provenance_status": "PARTIAL_CHAPTER_LEVEL_SCREENING_ONLY",
-  "provenance_correction": "Batch 005 is located; do not classify Chapters 51-64 as source-missing. Chapters 7-50 remain reconstructed with batch-level report evidence until full chapter sources are mapped."
+  "provenance_correction": "Batch 005 is located; do not classify Chapters 51-64 as source-missing. Chapters 7-50 remain reconstructed with batch-level report evidence until full chapter sources are mapped.",
+  "reconciliation_addendum": {
+    "date": "2026-12-13",
+    "report": "qa/RECOVERY_QA_CORRECTIVE_REPORT_2026-12-13.md",
+    "matrix": "sources/CHAPTER_RECONCILIATION_CORRECTION_2026-12-13.md",
+    "preliminary_high_similarity_chapters": "51-63, 66-78, 80-93",
+    "incomplete_chapters": [
+      64,
+      65,
+      79,
+      94
+    ],
+    "disposition": "RECOVERY_EDITION_1_0_NOT_APPROVED; BATCH_012_ON_HOLD"
+  }
 }
