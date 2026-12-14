@@ -1,23 +1,27 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.2.0",
-  "generated_date": "2026-12-13",
+  "manifest_version": "0.2.1",
+  "generated_date": "2026-12-14",
   "current_baseline": {
     "edition": "Consolidated Recovery Edition 1.0",
     "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
     "physical_pages": 102,
     "represented_chapter_positions": 155,
     "known_qa_gaps": [
-      "Editable historical consolidated master not yet recovered",
-      "Malformed source inventory layout",
+      "Editable master is a text-extracted derivative, not the recovered original master",
+      "Malformed source inventory on physical page 2 requires re-typesetting",
       "Page-numbered contents and PDF bookmarks incomplete",
-      "Chapter-level provenance reconciliation incomplete",
+      "Chapter-level source reconciliation for Chapters 7–50 incomplete",
+      "Chapters 51–94 have preliminary visible-text comparison only; semantic and technical validation pending",
+      "Chapters 95–125 remain reconstructed; full source manuscripts not located",
+      "Chapters 126–155 source lineage is generated-PDF text; original editable manuscripts not established",
       "Technical claim-to-source mapping incomplete",
       "Operational completeness and safety audit incomplete",
-      "Baseline PDF binaries are preserved in the owner's ChatGPT Library but not yet committed to GitHub",
-      "Page 99 has a verified two-line continuation and pagination inefficiency; no truncation found. Page 2 inventory layout remains malformed."
-    ]
+      "Baseline PDFs are preserved in ChatGPT Library but not uploaded to GitHub"
+    ],
+    "chapter_title_index": "155/155 titles populated; unique sequence 1–155",
+    "body_heading_scan": "One body heading each for Chapters 7–155; Chapters 1–6 preserved in facsimile"
   },
   "provenance_policy": {
     "original": "ORIGINAL",
@@ -38,7 +42,7 @@
   "next_batch": {
     "id": "012",
     "title": "Thermal Engineering, Heat Transfer and Industrial Process Systems",
-    "status": "ON_HOLD_PENDING_RECOVERY_QA_AND_SOURCE_RECONCILIATION"
+    "status": "ON_HOLD_PENDING_TECHNICAL_SOURCE_AND_OPERATIONAL_SAFETY_QA"
   },
   "repository_setup": {
     "initialized": true,
@@ -79,14 +83,15 @@
   },
   "migration_run": "2026-12-09-priority-intake-2",
   "current_migration_gaps": [
-    "PDF and transcript binaries are in ChatGPT Library but not yet in GitHub repository",
-    "Historical export contains additional binary artifacts not yet inventoried and selectively matched to chapters",
-    "Chapter titles and source locators not yet reconciled in 155-entry index",
-    "Editable derivative master not yet generated",
-    "Technical-source and operational completeness QA outstanding"
+    "Binary baseline PDFs and full source master are preserved in ChatGPT Library but not in GitHub",
+    "Historical reports for Batches 008–011 and generated v0.10/v0.11 source PDFs are not present in the available Library source set",
+    "Chapter-level source locators and editorial deltas remain incomplete",
+    "Technical claim-to-source mapping and standards/version applicability review outstanding",
+    "Operational and safety acceptance matrix outstanding",
+    "Editable derivative requires PDF layout remediation and full editorial validation"
   ],
-  "version": "0.2.0",
-  "last_updated": "2026-12-13",
+  "version": "0.2.1",
+  "last_updated": "2026-12-14",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "batch_012_status": "ON_HOLD_PENDING_TECHNICAL_SOURCE_AND_OPERATIONAL_SAFETY_QA",
   "qa_2026_12_10": {
@@ -109,7 +114,9 @@
     "2026-12-10 QA: structural chapter heading coverage and v0.1 facsimile preservation verified; publication gate failed on provenance granularity, navigation, malformed inventory, technical-source mapping, and operational/safety completeness. See qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md.",
     "2026-12-12: Corrected prior Batch 005 absence claim; located Batch 005 full report. Preliminary chapter lexical screen: 44 source sections located for Chapters 51-94; 40 high-similarity screens, four manual reviews (64,65,79,94). Chapters 7-50 retain reconstructed status with batch-level report evidence. See QA addendum and matrix.",
     "2026-12-13 corrective comparison: Chapters 64, 65, 79, and 94 have substantial source/PDF text-length discrepancies. Current consolidated bodies cannot be certified as complete recovered text. See corrective QA report.",
-    "2026-12-13 method correction: initial discrepancy report for Chapters 64, 65, 79, and 94 was based on incorrect source boundaries/raw DIL markup and is superseded. Corrected normalized visible-text screen: 44/44 Chapters 51-94 pass. See qa/RECOVERY_QA_METHOD_CORRECTION_2026-12-13.md."
+    "2026-12-13 method correction: initial discrepancy report for Chapters 64, 65, 79, and 94 was based on incorrect source boundaries/raw DIL markup and is superseded. Corrected normalized visible-text screen: 44/44 Chapters 51-94 pass. See qa/RECOVERY_QA_METHOD_CORRECTION_2026-12-13.md.",
+    "2026-12-14: Corrected MASTER_INDEX.json, which had null titles for all 155 positions despite titles being present in PDF pages 3–7. Rebuilt with 155 titles; sequence 1–155 unique; PDF body scan found one heading each for Chapters 7–155. See qa/INDEX_REPAIR_QA_2026-12-14.md.",
+    "The editable derivative is not the original historical master. No new cumulative PDF was generated because technical claim mapping, source reconciliation, and operational/safety QA remain incomplete."
   ],
   "source_reconciliation": {
     "status": "PARTIAL_CHAPTER_LEVEL_SCREENING",
@@ -331,6 +338,20 @@
     "library_path": "/Intelligent Civilization Archive/QA/ICA_Visual_Layout_and_Link_Audit_Addendum_2026-12-13.pdf",
     "page_2": "Confirmed malformed/clipped source inventory table; re-typesetting required.",
     "page_99": "Confirmed coherent continuation of paragraph from page 98; no missing text demonstrated; page-break inefficiency only.",
+    "independent_specialist_validation": false
+  },
+  "index_version": "0.1.6",
+  "index_repair_2026_12_14": {
+    "report": "qa/INDEX_REPAIR_QA_2026-12-14.md",
+    "master_index": "indexes/MASTER_INDEX.json",
+    "index_version": "0.1.6",
+    "chapter_titles_populated": 155,
+    "unique_sequential_numbers": true,
+    "body_headings_chapters_7_155": 149,
+    "missing_body_headings": [],
+    "duplicate_body_headings": [],
+    "disposition": "INDEX_REPAIRED; PUBLICATION_NOT_APPROVED",
+    "new_cumulative_pdf_generated": false,
     "independent_specialist_validation": false
   }
 }
