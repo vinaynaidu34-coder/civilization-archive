@@ -1,7 +1,7 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.2.1",
+  "manifest_version": "0.2.2",
   "generated_date": "2026-12-14",
   "current_baseline": {
     "edition": "Consolidated Recovery Edition 1.0",
@@ -18,7 +18,8 @@
       "Chapters 126–155 source lineage is generated-PDF text; original editable manuscripts not established",
       "Technical claim-to-source mapping incomplete",
       "Operational completeness and safety audit incomplete",
-      "Baseline PDFs are preserved in ChatGPT Library but not uploaded to GitHub"
+      "Baseline PDFs are preserved in ChatGPT Library but not uploaded to GitHub",
+      "Preliminary keyword indicator scan flags many chapters for manual operational-completeness review; see qa/OPERATIONAL_COMPLETENESS_SCREEN_2026-12-14.md"
     ],
     "chapter_title_index": "155/155 titles populated; unique sequence 1–155",
     "body_heading_scan": "One body heading each for Chapters 7–155; Chapters 1–6 preserved in facsimile"
@@ -90,7 +91,7 @@
     "Operational and safety acceptance matrix outstanding",
     "Editable derivative requires PDF layout remediation and full editorial validation"
   ],
-  "version": "0.2.1",
+  "version": "0.2.2",
   "last_updated": "2026-12-14",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "batch_012_status": "ON_HOLD_PENDING_TECHNICAL_SOURCE_AND_OPERATIONAL_SAFETY_QA",
@@ -352,6 +353,21 @@
     "duplicate_body_headings": [],
     "disposition": "INDEX_REPAIRED; PUBLICATION_NOT_APPROVED",
     "new_cumulative_pdf_generated": false,
+    "independent_specialist_validation": false
+  },
+  "operational_screen_2026_12_14": {
+    "report": "qa/OPERATIONAL_COMPLETENESS_SCREEN_2026-12-14.md",
+    "method": "Keyword indicator scan of extracted PDF body text for chapters 7–155; preliminary triage only, not semantic audit.",
+    "chapters_screened": 149,
+    "chapters_without_explicit_indicator": {
+      "practical_procedure": 59,
+      "dependencies": 101,
+      "failure_modes": 40,
+      "safety": 79,
+      "uncertainty": 101,
+      "per_chapter_reference_heading": 142
+    },
+    "disposition": "MANUAL_REVIEW_REQUIRED; DO_NOT_INTERPRET_AS_PROVEN_ABSENCE",
     "independent_specialist_validation": false
   }
 }
