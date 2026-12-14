@@ -1,7 +1,7 @@
 {
   "archive": "Intelligent Civilization Archive",
-  "index_version": "0.1.5",
-  "generated_date": "2026-12-13",
+  "index_version": "0.1.6",
+  "generated_date": "2026-12-14",
   "baseline_edition": "Consolidated Recovery Edition 1.0",
   "baseline_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "chapter_positions": 155,
@@ -9,7 +9,7 @@
     {
       "chapter_id": "ICA-CH-001",
       "chapter_number": 1,
-      "title": null,
+      "title": "The scientific method",
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
@@ -20,7 +20,7 @@
     {
       "chapter_id": "ICA-CH-002",
       "chapter_number": 2,
-      "title": null,
+      "title": "Mathematics — the language of measurement and prediction",
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
@@ -31,7 +31,7 @@
     {
       "chapter_id": "ICA-CH-003",
       "chapter_number": 3,
-      "title": null,
+      "title": "Measurement, standards, and metrology",
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
@@ -42,7 +42,7 @@
     {
       "chapter_id": "ICA-CH-004",
       "chapter_number": 4,
-      "title": null,
+      "title": "Logic and critical reasoning",
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
@@ -53,7 +53,7 @@
     {
       "chapter_id": "ICA-CH-005",
       "chapter_number": 5,
-      "title": null,
+      "title": "Knowledge preservation and transmission",
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
@@ -64,7 +64,7 @@
     {
       "chapter_id": "ICA-CH-006",
       "chapter_number": 6,
-      "title": null,
+      "title": "Minimum viable knowledge infrastructure",
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
@@ -75,7 +75,7 @@
     {
       "chapter_id": "ICA-CH-007",
       "chapter_number": 7,
-      "title": null,
+      "title": "Mathematical literacy, number systems, and arithmetic",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -86,7 +86,7 @@
     {
       "chapter_id": "ICA-CH-008",
       "chapter_number": 8,
-      "title": null,
+      "title": "Algebra, equations, inequalities, and functions",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -97,7 +97,7 @@
     {
       "chapter_id": "ICA-CH-009",
       "chapter_number": 9,
-      "title": null,
+      "title": "Geometry, trigonometry, and vectors",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -108,7 +108,7 @@
     {
       "chapter_id": "ICA-CH-010",
       "chapter_number": 10,
-      "title": null,
+      "title": "Calculus and differential equations",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -119,7 +119,7 @@
     {
       "chapter_id": "ICA-CH-011",
       "chapter_number": 11,
-      "title": null,
+      "title": "Linear algebra and matrix methods",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -130,7 +130,7 @@
     {
       "chapter_id": "ICA-CH-012",
       "chapter_number": 12,
-      "title": null,
+      "title": "Discrete mathematics, logic, combinatorics, and algorithms",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -141,7 +141,7 @@
     {
       "chapter_id": "ICA-CH-013",
       "chapter_number": 13,
-      "title": null,
+      "title": "Probability, statistics, and evidence from data",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -152,7 +152,7 @@
     {
       "chapter_id": "ICA-CH-014",
       "chapter_number": 14,
-      "title": null,
+      "title": "Numerical mathematics and computational reliability",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -163,7 +163,7 @@
     {
       "chapter_id": "ICA-CH-015",
       "chapter_number": 15,
-      "title": null,
+      "title": "Optimization and operations research",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -174,7 +174,7 @@
     {
       "chapter_id": "ICA-CH-016",
       "chapter_number": 16,
-      "title": null,
+      "title": "Mathematical modeling and applied problem solving",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -185,7 +185,7 @@
     {
       "chapter_id": "ICA-CH-017",
       "chapter_number": 17,
-      "title": null,
+      "title": "Mathematics education, tools, and practical transmission",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -196,7 +196,7 @@
     {
       "chapter_id": "ICA-CH-018",
       "chapter_number": 18,
-      "title": null,
+      "title": "Mathematical safety, failure modes, and reconstruction priorities",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -207,7 +207,7 @@
     {
       "chapter_id": "ICA-CH-019",
       "chapter_number": 19,
-      "title": null,
+      "title": "Physics as a quantitative science: models, systems, and physical quantities",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -218,7 +218,7 @@
     {
       "chapter_id": "ICA-CH-020",
       "chapter_number": 20,
-      "title": null,
+      "title": "Kinematics: describing motion",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -229,7 +229,7 @@
     {
       "chapter_id": "ICA-CH-021",
       "chapter_number": 21,
-      "title": null,
+      "title": "Forces, Newton's laws, equilibrium, and friction",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -240,7 +240,7 @@
     {
       "chapter_id": "ICA-CH-022",
       "chapter_number": 22,
-      "title": null,
+      "title": "Work, energy, power, and conservation",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -251,7 +251,7 @@
     {
       "chapter_id": "ICA-CH-023",
       "chapter_number": 23,
-      "title": null,
+      "title": "Momentum, impulse, collisions, and center of mass",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -262,7 +262,7 @@
     {
       "chapter_id": "ICA-CH-024",
       "chapter_number": 24,
-      "title": null,
+      "title": "Rotational mechanics and angular momentum",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -273,7 +273,7 @@
     {
       "chapter_id": "ICA-CH-025",
       "chapter_number": 25,
-      "title": null,
+      "title": "Gravitation and orbital motion",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -284,7 +284,7 @@
     {
       "chapter_id": "ICA-CH-026",
       "chapter_number": 26,
-      "title": null,
+      "title": "Fluid statics and fluid dynamics",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -295,7 +295,7 @@
     {
       "chapter_id": "ICA-CH-027",
       "chapter_number": 27,
-      "title": null,
+      "title": "Thermal physics: temperature, heat, and transfer",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -306,7 +306,7 @@
     {
       "chapter_id": "ICA-CH-028",
       "chapter_number": 28,
-      "title": null,
+      "title": "Kinetic theory and gases",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -317,7 +317,7 @@
     {
       "chapter_id": "ICA-CH-029",
       "chapter_number": 29,
-      "title": null,
+      "title": "Thermodynamic laws, entropy, engines, and heat pumps",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -328,7 +328,7 @@
     {
       "chapter_id": "ICA-CH-030",
       "chapter_number": 30,
-      "title": null,
+      "title": "Energy accounting and practical energy systems",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -339,7 +339,7 @@
     {
       "chapter_id": "ICA-CH-031",
       "chapter_number": 31,
-      "title": null,
+      "title": "Experimental practice, safety, and reconstruction capability",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -350,7 +350,7 @@
     {
       "chapter_id": "ICA-CH-032",
       "chapter_number": 32,
-      "title": null,
+      "title": "Chemistry as the science of matter and transformation",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -361,7 +361,7 @@
     {
       "chapter_id": "ICA-CH-033",
       "chapter_number": 33,
-      "title": null,
+      "title": "Atomic structure, isotopes, ions, and the mole",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -372,7 +372,7 @@
     {
       "chapter_id": "ICA-CH-034",
       "chapter_number": 34,
-      "title": null,
+      "title": "The periodic table and periodic chemical behavior",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -383,7 +383,7 @@
     {
       "chapter_id": "ICA-CH-035",
       "chapter_number": 35,
-      "title": null,
+      "title": "Chemical bonding and intermolecular forces",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -394,7 +394,7 @@
     {
       "chapter_id": "ICA-CH-036",
       "chapter_number": 36,
-      "title": null,
+      "title": "Molecular geometry, polarity, and structure-property relationships",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -405,7 +405,7 @@
     {
       "chapter_id": "ICA-CH-037",
       "chapter_number": 37,
-      "title": null,
+      "title": "Chemical equations, stoichiometry, and reaction accounting",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -416,7 +416,7 @@
     {
       "chapter_id": "ICA-CH-038",
       "chapter_number": 38,
-      "title": null,
+      "title": "Reaction classes and chemical transformation",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -427,7 +427,7 @@
     {
       "chapter_id": "ICA-CH-039",
       "chapter_number": 39,
-      "title": null,
+      "title": "Chemical energetics and thermochemistry",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -438,7 +438,7 @@
     {
       "chapter_id": "ICA-CH-040",
       "chapter_number": 40,
-      "title": null,
+      "title": "Solutions, concentration, and solubility",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -449,7 +449,7 @@
     {
       "chapter_id": "ICA-CH-041",
       "chapter_number": 41,
-      "title": null,
+      "title": "Acids, bases, pH, and buffer systems",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -460,7 +460,7 @@
     {
       "chapter_id": "ICA-CH-042",
       "chapter_number": 42,
-      "title": null,
+      "title": "Chemical kinetics, reaction rates, and catalysis",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -471,7 +471,7 @@
     {
       "chapter_id": "ICA-CH-043",
       "chapter_number": 43,
-      "title": null,
+      "title": "Chemical equilibrium and coupled systems",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -482,7 +482,7 @@
     {
       "chapter_id": "ICA-CH-044",
       "chapter_number": 44,
-      "title": null,
+      "title": "Oxidation-reduction and electrochemistry",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -493,7 +493,7 @@
     {
       "chapter_id": "ICA-CH-045",
       "chapter_number": 45,
-      "title": null,
+      "title": "Organic chemistry: carbon frameworks and functional groups",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -504,7 +504,7 @@
     {
       "chapter_id": "ICA-CH-046",
       "chapter_number": 46,
-      "title": null,
+      "title": "Inorganic chemistry, minerals, metals, ceramics, and fertilizers",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -515,7 +515,7 @@
     {
       "chapter_id": "ICA-CH-047",
       "chapter_number": 47,
-      "title": null,
+      "title": "Analytical chemistry, sampling, and quality assurance",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -526,7 +526,7 @@
     {
       "chapter_id": "ICA-CH-048",
       "chapter_number": 48,
-      "title": null,
+      "title": "Chemical process systems and essential civilizational services",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -537,7 +537,7 @@
     {
       "chapter_id": "ICA-CH-049",
       "chapter_number": 49,
-      "title": null,
+      "title": "Chemical safety, hazard communication, and waste stewardship",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -548,7 +548,7 @@
     {
       "chapter_id": "ICA-CH-050",
       "chapter_number": 50,
-      "title": null,
+      "title": "Low-resource chemistry, practical learning, and reconstruction priorities",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -559,7 +559,7 @@
     {
       "chapter_id": "ICA-CH-051",
       "chapter_number": 51,
-      "title": null,
+      "title": "Biology: principles of living systems",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -570,7 +570,7 @@
     {
       "chapter_id": "ICA-CH-052",
       "chapter_number": 52,
-      "title": null,
+      "title": "Cell biology: the fundamental unit of life",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -581,7 +581,7 @@
     {
       "chapter_id": "ICA-CH-053",
       "chapter_number": 53,
-      "title": null,
+      "title": "Biological molecules and biochemistry",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -592,7 +592,7 @@
     {
       "chapter_id": "ICA-CH-054",
       "chapter_number": 54,
-      "title": null,
+      "title": "Cellular membranes and transport",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -603,7 +603,7 @@
     {
       "chapter_id": "ICA-CH-055",
       "chapter_number": 55,
-      "title": null,
+      "title": "Enzymes and biological catalysis",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -614,7 +614,7 @@
     {
       "chapter_id": "ICA-CH-056",
       "chapter_number": 56,
-      "title": null,
+      "title": "Cellular metabolism and biological energy",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -625,7 +625,7 @@
     {
       "chapter_id": "ICA-CH-057",
       "chapter_number": 57,
-      "title": null,
+      "title": "Photosynthesis and biological energy capture",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -636,7 +636,7 @@
     {
       "chapter_id": "ICA-CH-058",
       "chapter_number": 58,
-      "title": null,
+      "title": "DNA, RNA, and gene expression",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -647,7 +647,7 @@
     {
       "chapter_id": "ICA-CH-059",
       "chapter_number": 59,
-      "title": null,
+      "title": "Genetics, inheritance, and biological variation",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -658,7 +658,7 @@
     {
       "chapter_id": "ICA-CH-060",
       "chapter_number": 60,
-      "title": null,
+      "title": "Evolution and the origin of biological diversity",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -669,7 +669,7 @@
     {
       "chapter_id": "ICA-CH-061",
       "chapter_number": 61,
-      "title": null,
+      "title": "Microbiology: bacteria, archaea, fungi, and viruses",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -680,7 +680,7 @@
     {
       "chapter_id": "ICA-CH-062",
       "chapter_number": 62,
-      "title": null,
+      "title": "Organismal physiology and homeostasis",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -691,7 +691,7 @@
     {
       "chapter_id": "ICA-CH-063",
       "chapter_number": 63,
-      "title": null,
+      "title": "Immunology and biological defense",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -702,7 +702,7 @@
     {
       "chapter_id": "ICA-CH-064",
       "chapter_number": 64,
-      "title": null,
+      "title": "Biological research methods, biosafety, and knowledge reproducibility",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -713,7 +713,7 @@
     {
       "chapter_id": "ICA-CH-065",
       "chapter_number": 65,
-      "title": null,
+      "title": "Agriculture as a civilizational system",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -724,7 +724,7 @@
     {
       "chapter_id": "ICA-CH-066",
       "chapter_number": 66,
-      "title": null,
+      "title": "Soil science: formation, structure, and function",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -735,7 +735,7 @@
     {
       "chapter_id": "ICA-CH-067",
       "chapter_number": 67,
-      "title": null,
+      "title": "Soil fertility and nutrient cycles",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -746,7 +746,7 @@
     {
       "chapter_id": "ICA-CH-068",
       "chapter_number": 68,
-      "title": null,
+      "title": "Soil assessment and field diagnostics",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -757,7 +757,7 @@
     {
       "chapter_id": "ICA-CH-069",
       "chapter_number": 69,
-      "title": null,
+      "title": "Crop physiology and production",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -768,7 +768,7 @@
     {
       "chapter_id": "ICA-CH-070",
       "chapter_number": 70,
-      "title": null,
+      "title": "Crop rotation, agroecology, and integrated farming systems",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -779,7 +779,7 @@
     {
       "chapter_id": "ICA-CH-071",
       "chapter_number": 71,
-      "title": null,
+      "title": "Seeds, crop genetics, and plant genetic resources",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -790,7 +790,7 @@
     {
       "chapter_id": "ICA-CH-072",
       "chapter_number": 72,
-      "title": null,
+      "title": "Agricultural water management and irrigation",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -801,7 +801,7 @@
     {
       "chapter_id": "ICA-CH-073",
       "chapter_number": 73,
-      "title": null,
+      "title": "Integrated pest and disease management",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -812,7 +812,7 @@
     {
       "chapter_id": "ICA-CH-074",
       "chapter_number": 74,
-      "title": null,
+      "title": "Animal husbandry and integrated livestock systems",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -823,7 +823,7 @@
     {
       "chapter_id": "ICA-CH-075",
       "chapter_number": 75,
-      "title": null,
+      "title": "Harvesting, postharvest management, and food preservation",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -834,7 +834,7 @@
     {
       "chapter_id": "ICA-CH-076",
       "chapter_number": 76,
-      "title": null,
+      "title": "Food systems, nutrition, and food security",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -845,7 +845,7 @@
     {
       "chapter_id": "ICA-CH-077",
       "chapter_number": 77,
-      "title": null,
+      "title": "Establishing a low-resource agricultural system",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -856,7 +856,7 @@
     {
       "chapter_id": "ICA-CH-078",
       "chapter_number": 78,
-      "title": null,
+      "title": "Agricultural failure analysis and resilience",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -867,7 +867,7 @@
     {
       "chapter_id": "ICA-CH-079",
       "chapter_number": 79,
-      "title": null,
+      "title": "Safety, environmental stewardship, and ethical governance",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -878,7 +878,7 @@
     {
       "chapter_id": "ICA-CH-080",
       "chapter_number": 80,
-      "title": null,
+      "title": "Hydrology and the global water cycle",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -889,7 +889,7 @@
     {
       "chapter_id": "ICA-CH-081",
       "chapter_number": 81,
-      "title": null,
+      "title": "Watersheds, source protection, and water-resource planning",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -900,7 +900,7 @@
     {
       "chapter_id": "ICA-CH-082",
       "chapter_number": 82,
-      "title": null,
+      "title": "Groundwater, aquifers, and well systems",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -911,7 +911,7 @@
     {
       "chapter_id": "ICA-CH-083",
       "chapter_number": 83,
-      "title": null,
+      "title": "Water-quality science and contaminant classification",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -922,7 +922,7 @@
     {
       "chapter_id": "ICA-CH-084",
       "chapter_number": 84,
-      "title": null,
+      "title": "Water sampling, measurement, and surveillance",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -933,7 +933,7 @@
     {
       "chapter_id": "ICA-CH-085",
       "chapter_number": 85,
-      "title": null,
+      "title": "Drinking-water treatment engineering",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -944,7 +944,7 @@
     {
       "chapter_id": "ICA-CH-086",
       "chapter_number": 86,
-      "title": null,
+      "title": "Disinfection, distribution, and safe storage",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -955,7 +955,7 @@
     {
       "chapter_id": "ICA-CH-087",
       "chapter_number": 87,
-      "title": null,
+      "title": "Wastewater engineering and treatment",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -966,7 +966,7 @@
     {
       "chapter_id": "ICA-CH-088",
       "chapter_number": 88,
-      "title": null,
+      "title": "Sanitation systems and the safe sanitation chain",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -977,7 +977,7 @@
     {
       "chapter_id": "ICA-CH-089",
       "chapter_number": 89,
-      "title": null,
+      "title": "Onsite sanitation, septic systems, and fecal-sludge management",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -988,7 +988,7 @@
     {
       "chapter_id": "ICA-CH-090",
       "chapter_number": 90,
-      "title": null,
+      "title": "Stormwater, drainage, flooding, and urban resilience",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -999,7 +999,7 @@
     {
       "chapter_id": "ICA-CH-091",
       "chapter_number": 91,
-      "title": null,
+      "title": "Water reuse, resource recovery, and circular water systems",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -1010,7 +1010,7 @@
     {
       "chapter_id": "ICA-CH-092",
       "chapter_number": 92,
-      "title": null,
+      "title": "Water, sanitation, hygiene, and disease transmission",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -1021,7 +1021,7 @@
     {
       "chapter_id": "ICA-CH-093",
       "chapter_number": 93,
-      "title": null,
+      "title": "Emergency water, sanitation, and disaster response",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -1032,7 +1032,7 @@
     {
       "chapter_id": "ICA-CH-094",
       "chapter_number": 94,
-      "title": null,
+      "title": "Water governance, institutional design, and reconstruction",
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
@@ -1043,7 +1043,7 @@
     {
       "chapter_id": "ICA-CH-095",
       "chapter_number": 95,
-      "title": null,
+      "title": "Earth systems, geologic time, and the rock cycle",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1054,7 +1054,7 @@
     {
       "chapter_id": "ICA-CH-096",
       "chapter_number": 96,
-      "title": null,
+      "title": "Plate tectonics, earthquakes, and crustal deformation",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1065,7 +1065,7 @@
     {
       "chapter_id": "ICA-CH-097",
       "chapter_number": 97,
-      "title": null,
+      "title": "Volcanism, geothermal systems, and volcanic hazards",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1076,7 +1076,7 @@
     {
       "chapter_id": "ICA-CH-098",
       "chapter_number": 98,
-      "title": null,
+      "title": "Weathering, erosion, sediment transport, and landforms",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1087,7 +1087,7 @@
     {
       "chapter_id": "ICA-CH-099",
       "chapter_number": 99,
-      "title": null,
+      "title": "Mineralogy, crystallography, and geochemical identification",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1098,7 +1098,7 @@
     {
       "chapter_id": "ICA-CH-100",
       "chapter_number": 100,
-      "title": null,
+      "title": "Ore deposits, exploration, and mineral resource estimation",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1109,7 +1109,7 @@
     {
       "chapter_id": "ICA-CH-101",
       "chapter_number": 101,
-      "title": null,
+      "title": "Mineral processing, beneficiation, and extractive systems",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1120,7 +1120,7 @@
     {
       "chapter_id": "ICA-CH-102",
       "chapter_number": 102,
-      "title": null,
+      "title": "Materials science: structure, properties, and performance",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1131,7 +1131,7 @@
     {
       "chapter_id": "ICA-CH-103",
       "chapter_number": 103,
-      "title": null,
+      "title": "Metallurgy, alloys, phase diagrams, and heat treatment",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1142,7 +1142,7 @@
     {
       "chapter_id": "ICA-CH-104",
       "chapter_number": 104,
-      "title": null,
+      "title": "Corrosion, degradation, and protective systems",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1153,7 +1153,7 @@
     {
       "chapter_id": "ICA-CH-105",
       "chapter_number": 105,
-      "title": null,
+      "title": "Ceramics, glass, cementitious materials, and refractories",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1164,7 +1164,7 @@
     {
       "chapter_id": "ICA-CH-106",
       "chapter_number": 106,
-      "title": null,
+      "title": "Polymers, elastomers, composites, and engineered materials",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1175,7 +1175,7 @@
     {
       "chapter_id": "ICA-CH-107",
       "chapter_number": 107,
-      "title": null,
+      "title": "Critical minerals, resource governance, and circular materials",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1186,7 +1186,7 @@
     {
       "chapter_id": "ICA-CH-108",
       "chapter_number": 108,
-      "title": null,
+      "title": "Geological hazards, land stability, and risk mapping",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1197,7 +1197,7 @@
     {
       "chapter_id": "ICA-CH-109",
       "chapter_number": 109,
-      "title": null,
+      "title": "Geophysical methods, remote sensing, and geospatial data",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1208,7 +1208,7 @@
     {
       "chapter_id": "ICA-CH-110",
       "chapter_number": 110,
-      "title": null,
+      "title": "Mining safety, tailings, closure, and post-extraction stewardship",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1219,7 +1219,7 @@
     {
       "chapter_id": "ICA-CH-111",
       "chapter_number": 111,
-      "title": null,
+      "title": "Surveying, geodesy, and geospatial control",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1230,7 +1230,7 @@
     {
       "chapter_id": "ICA-CH-112",
       "chapter_number": 112,
-      "title": null,
+      "title": "Site selection, land use, and hazard screening",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1241,7 +1241,7 @@
     {
       "chapter_id": "ICA-CH-113",
       "chapter_number": 113,
-      "title": null,
+      "title": "Soil mechanics and geotechnical characterization",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1252,7 +1252,7 @@
     {
       "chapter_id": "ICA-CH-114",
       "chapter_number": 114,
-      "title": null,
+      "title": "Foundations, retaining structures, and ground improvement",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1263,7 +1263,7 @@
     {
       "chapter_id": "ICA-CH-115",
       "chapter_number": 115,
-      "title": null,
+      "title": "Structural mechanics, load paths, and design philosophy",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1274,7 +1274,7 @@
     {
       "chapter_id": "ICA-CH-116",
       "chapter_number": 116,
-      "title": null,
+      "title": "Structural systems and construction materials",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1285,7 +1285,7 @@
     {
       "chapter_id": "ICA-CH-117",
       "chapter_number": 117,
-      "title": null,
+      "title": "Building envelopes, moisture, and indoor environmental quality",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1296,7 +1296,7 @@
     {
       "chapter_id": "ICA-CH-118",
       "chapter_number": 118,
-      "title": null,
+      "title": "Building services, fire safety, and life safety",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1307,7 +1307,7 @@
     {
       "chapter_id": "ICA-CH-119",
       "chapter_number": 119,
-      "title": null,
+      "title": "Construction methods, temporary works, and sequencing",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1318,7 +1318,7 @@
     {
       "chapter_id": "ICA-CH-120",
       "chapter_number": 120,
-      "title": null,
+      "title": "Construction quality assurance, codes, and commissioning",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1329,7 +1329,7 @@
     {
       "chapter_id": "ICA-CH-121",
       "chapter_number": 121,
-      "title": null,
+      "title": "Roads, streets, and pavement engineering",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1340,7 +1340,7 @@
     {
       "chapter_id": "ICA-CH-122",
       "chapter_number": 122,
-      "title": null,
+      "title": "Bridges, culverts, tunnels, and transportation structures",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1351,7 +1351,7 @@
     {
       "chapter_id": "ICA-CH-123",
       "chapter_number": 123,
-      "title": null,
+      "title": "Utility corridors and infrastructure interfaces",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1362,7 +1362,7 @@
     {
       "chapter_id": "ICA-CH-124",
       "chapter_number": 124,
-      "title": null,
+      "title": "Infrastructure asset management, inspection, and maintenance",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1373,7 +1373,7 @@
     {
       "chapter_id": "ICA-CH-125",
       "chapter_number": 125,
-      "title": null,
+      "title": "Resilient, sustainable, and adaptive reconstruction planning",
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1384,7 +1384,7 @@
     {
       "chapter_id": "ICA-CH-126",
       "chapter_number": 126,
-      "title": null,
+      "title": "Electrical quantities, circuit laws, and measurement",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1395,7 +1395,7 @@
     {
       "chapter_id": "ICA-CH-127",
       "chapter_number": 127,
-      "title": null,
+      "title": "AC systems, phasors, frequency, and three-phase power",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1406,7 +1406,7 @@
     {
       "chapter_id": "ICA-CH-128",
       "chapter_number": 128,
-      "title": null,
+      "title": "Generators, prime movers, and conversion",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1417,7 +1417,7 @@
     {
       "chapter_id": "ICA-CH-129",
       "chapter_number": 129,
-      "title": null,
+      "title": "Transformers and substations",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1428,7 +1428,7 @@
     {
       "chapter_id": "ICA-CH-130",
       "chapter_number": 130,
-      "title": null,
+      "title": "Transmission, distribution, and topology",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1439,7 +1439,7 @@
     {
       "chapter_id": "ICA-CH-131",
       "chapter_number": 131,
-      "title": null,
+      "title": "Protection, relaying, fault analysis, and restoration",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1450,7 +1450,7 @@
     {
       "chapter_id": "ICA-CH-132",
       "chapter_number": 132,
-      "title": null,
+      "title": "Grid operations, frequency, voltage, and stability",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1461,7 +1461,7 @@
     {
       "chapter_id": "ICA-CH-133",
       "chapter_number": 133,
-      "title": null,
+      "title": "Batteries and electrochemical storage",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1472,7 +1472,7 @@
     {
       "chapter_id": "ICA-CH-134",
       "chapter_number": 134,
-      "title": null,
+      "title": "Renewable integration",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1483,7 +1483,7 @@
     {
       "chapter_id": "ICA-CH-135",
       "chapter_number": 135,
-      "title": null,
+      "title": "Microgrids and islanding",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1494,7 +1494,7 @@
     {
       "chapter_id": "ICA-CH-136",
       "chapter_number": 136,
-      "title": null,
+      "title": "Power electronics, inverters, drives",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1505,7 +1505,7 @@
     {
       "chapter_id": "ICA-CH-137",
       "chapter_number": 137,
-      "title": null,
+      "title": "Grounding, bonding, lightning, safety",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1516,7 +1516,7 @@
     {
       "chapter_id": "ICA-CH-138",
       "chapter_number": 138,
-      "title": null,
+      "title": "Instrumentation, telemetry, automation",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1527,7 +1527,7 @@
     {
       "chapter_id": "ICA-CH-139",
       "chapter_number": 139,
-      "title": null,
+      "title": "Efficiency, demand management, thermal systems",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1538,7 +1538,7 @@
     {
       "chapter_id": "ICA-CH-140",
       "chapter_number": 140,
-      "title": null,
+      "title": "Energy infrastructure resilience and stewardship",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1549,7 +1549,7 @@
     {
       "chapter_id": "ICA-CH-141",
       "chapter_number": 141,
-      "title": null,
+      "title": "Mechanical systems thinking and design requirements",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1560,7 +1560,7 @@
     {
       "chapter_id": "ICA-CH-142",
       "chapter_number": 142,
-      "title": null,
+      "title": "Statics, dynamics, and machine motion",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1571,7 +1571,7 @@
     {
       "chapter_id": "ICA-CH-143",
       "chapter_number": 143,
-      "title": null,
+      "title": "Strength of materials, stress, strain, and fatigue",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1582,7 +1582,7 @@
     {
       "chapter_id": "ICA-CH-144",
       "chapter_number": 144,
-      "title": null,
+      "title": "Mechanisms, bearings, gears, belts, and couplings",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1593,7 +1593,7 @@
     {
       "chapter_id": "ICA-CH-145",
       "chapter_number": 145,
-      "title": null,
+      "title": "Tribology, lubrication, wear, and surface engineering",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1604,7 +1604,7 @@
     {
       "chapter_id": "ICA-CH-146",
       "chapter_number": 146,
-      "title": null,
+      "title": "Fluid mechanics, pumps, fans, and compressors",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1615,7 +1615,7 @@
     {
       "chapter_id": "ICA-CH-147",
       "chapter_number": 147,
-      "title": null,
+      "title": "Thermo-mechanical systems and heat engines",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1626,7 +1626,7 @@
     {
       "chapter_id": "ICA-CH-148",
       "chapter_number": 148,
-      "title": null,
+      "title": "Materials selection and engineering metallurgy",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1637,7 +1637,7 @@
     {
       "chapter_id": "ICA-CH-149",
       "chapter_number": 149,
-      "title": null,
+      "title": "Manufacturing processes: casting, forming, machining, joining",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1648,7 +1648,7 @@
     {
       "chapter_id": "ICA-CH-150",
       "chapter_number": 150,
-      "title": null,
+      "title": "Dimensional metrology, tolerances, and interchangeability",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1659,7 +1659,7 @@
     {
       "chapter_id": "ICA-CH-151",
       "chapter_number": 151,
-      "title": null,
+      "title": "Additive manufacturing and digital production",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1670,7 +1670,7 @@
     {
       "chapter_id": "ICA-CH-152",
       "chapter_number": 152,
-      "title": null,
+      "title": "Machine tools, automation, robotics, and human factors",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1681,7 +1681,7 @@
     {
       "chapter_id": "ICA-CH-153",
       "chapter_number": 153,
-      "title": null,
+      "title": "Maintenance engineering, reliability, and asset life",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1692,7 +1692,7 @@
     {
       "chapter_id": "ICA-CH-154",
       "chapter_number": 154,
-      "title": null,
+      "title": "Industrial safety, guarding, and hazardous energy control",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1703,7 +1703,7 @@
     {
       "chapter_id": "ICA-CH-155",
       "chapter_number": 155,
-      "title": null,
+      "title": "Repairability, spare parts, and industrial capability",
       "provenance": "RECOVERED_GENERATED_ARTIFACT",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
@@ -1750,5 +1750,22 @@
     "report": "qa/VISUAL_LAYOUT_AUDIT_2026-12-13.md",
     "page_2": "INVENTORY_LAYOUT_DEFECT_CONFIRMED",
     "page_99": "CONTINUATION_CONFIRMED_NO_TRUNCATION"
-  }
+  },
+  "chapter_titles_populated": 155,
+  "sequence_checks": {
+    "toc_titles": 155,
+    "unique_toc_numbers": 155,
+    "expected_sequence": "1–155",
+    "body_heading_occurrences_7_155": 149,
+    "missing_body_headings_7_155": [],
+    "duplicate_body_headings_7_155": [],
+    "note": "PDF text scan found exactly one body heading for each chapter 7–155; chapters 1–6 are preserved in the v0.1 facsimile."
+  },
+  "notes": [
+    "Chapter titles populated from Recovery Edition 1.0 physical pages 3–7; all 155 numbers are unique and sequential.",
+    "Body heading scan confirms one heading each for Chapters 7–155. This is structural coverage, not content-completeness or technical validation.",
+    "Chapters 51–94 have preliminary normalized visible-text matches to located Batch 005–007 reports; not semantic, technical, or safety validation.",
+    "Chapters 7–50 remain reconstructed despite batch-level historical reports because one-to-one original chapter manuscripts are not established.",
+    "Chapters 95–125 remain reconstructed; Chapters 126–155 are text recovered from generated PDFs, not original editable manuscripts."
+  ]
 }
