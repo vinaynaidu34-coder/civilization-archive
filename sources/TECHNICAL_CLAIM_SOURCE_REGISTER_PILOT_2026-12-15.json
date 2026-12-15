@@ -1,0 +1,41 @@
+{
+  "register_version": "0.1.0",
+  "assessment_date": "2026-12-15",
+  "scope": "Pilot, not archive-wide validation",
+  "claims": [
+    {
+      "id": "ICA-CLM-085-001",
+      "chapter": 85,
+      "claim": "A conventional treatment train may include coagulation, flocculation, sedimentation, filtration and disinfection, with steps selected according to source-water quality.",
+      "source": "CDC How Water Treatment Works",
+      "url": "https://www.cdc.gov/drinking-water/about/how-water-treatment-works.html",
+      "status": "SUPPORTED_AT_GENERAL_EDUCATIONAL_LEVEL",
+      "limitation": "Not a design manual or treatment guarantee."
+    },
+    {
+      "id": "ICA-CLM-154-001",
+      "chapter": 154,
+      "claim": "Push buttons and selector switches are not energy-isolating devices; stored energy and isolation verification matter in covered servicing and maintenance.",
+      "source": "OSHA 29 CFR 1910.147",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+      "status": "SUPPORTED_WITH_US_GENERAL_INDUSTRY_SCOPE_LIMITS",
+      "limitation": "Not a machine-specific procedure; regulatory applicability varies."
+    },
+    {
+      "id": "ICA-CLM-118-001",
+      "chapter": 118,
+      "claim": "Fire/life-safety design claims require mapping to locally adopted code editions and occupancy/jurisdiction.",
+      "source": null,
+      "url": null,
+      "status": "OPEN_HIGH_CONSEQUENCE_REVIEW"
+    },
+    {
+      "id": "ICA-CLM-131-001",
+      "chapter": 131,
+      "claim": "Protection, relay coordination and fault-analysis claims require mapping to applicable electrical codes, utility rules and current standards.",
+      "source": null,
+      "url": null,
+      "status": "OPEN_HIGH_CONSEQUENCE_REVIEW"
+    }
+  ]
+}
