@@ -1,8 +1,8 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.2.2",
-  "generated_date": "2026-12-14",
+  "manifest_version": "0.2.3",
+  "generated_date": "2026-12-15",
   "current_baseline": {
     "edition": "Consolidated Recovery Edition 1.0",
     "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
@@ -369,5 +369,28 @@
     },
     "disposition": "MANUAL_REVIEW_REQUIRED; DO_NOT_INTERPRET_AS_PROVEN_ABSENCE",
     "independent_specialist_validation": false
+  },
+  "latest_recovery_cycle": {
+    "date": "2026-12-15",
+    "report": "qa/RECOVERY_QA_2026-12-15.md",
+    "derivative_master": "sources/ICA_Editable_Derivative_Master_v0.6.md",
+    "technical_claim_source_register": "sources/TECHNICAL_CLAIM_SOURCE_REGISTER_PILOT_2026-12-15.json",
+    "package": "Local QA package; not a repository binary upload",
+    "findings": {
+      "chapter_headings": "149 body headings detected for chapters 7-155; no missing or duplicate numbers",
+      "facsimile": "7/7 pages pixel-identical at 72 dpi",
+      "source_export": "50 conversations; archive-related conversations only Archive civilization guide and Civilization Archive Batch; no separately titled Batch 008-011 conversation in supplied export",
+      "claim_mapping": "Pilot only; Chapters 85 and 154 mapped at general/regulatory level; Chapters 118 and 131 remain open"
+    },
+    "open_gates": [
+      "Chapter-level source reconciliation for reconstructed Chapters 7-50 and 95-125",
+      "Generated-artifact source reconciliation for Chapters 126-155",
+      "Comprehensive claim-to-source mapping",
+      "Manual safety and operational completeness review",
+      "Repair physical PDF page 2 source inventory",
+      "Page-numbered TOC, continuous pagination, PDF bookmarks",
+      "New consolidated edition rendering and integrity verification"
+    ],
+    "batch_012_status": "ON_HOLD"
   }
 }
