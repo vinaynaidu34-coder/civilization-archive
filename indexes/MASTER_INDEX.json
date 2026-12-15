@@ -1,7 +1,7 @@
 {
   "archive": "Intelligent Civilization Archive",
-  "index_version": "0.1.6",
-  "generated_date": "2026-12-14",
+  "index_version": "0.1.7",
+  "generated_date": "2026-12-15",
   "baseline_edition": "Consolidated Recovery Edition 1.0",
   "baseline_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "chapter_positions": 155,
@@ -1767,5 +1767,14 @@
     "Chapters 51–94 have preliminary normalized visible-text matches to located Batch 005–007 reports; not semantic, technical, or safety validation.",
     "Chapters 7–50 remain reconstructed despite batch-level historical reports because one-to-one original chapter manuscripts are not established.",
     "Chapters 95–125 remain reconstructed; Chapters 126–155 are text recovered from generated PDFs, not original editable manuscripts."
-  ]
+  ],
+  "latest_qa": {
+    "date": "2026-12-15",
+    "report": "qa/RECOVERY_QA_2026-12-15.md",
+    "structural_scan": "149 chapter-body headings for chapters 7-155; no missing or duplicate heading numbers detected",
+    "original_facsimile": "7 of 7 pages pixel-identical at 72 dpi",
+    "source_export_inventory": "50 conversations; archive-related conversation titles are Archive civilization guide and Civilization Archive Batch; no separately titled Batch 008-011 conversation in supplied export",
+    "technical_claim_register": "sources/TECHNICAL_CLAIM_SOURCE_REGISTER_PILOT_2026-12-15.json",
+    "publication_decision": "HOLD"
+  }
 }
