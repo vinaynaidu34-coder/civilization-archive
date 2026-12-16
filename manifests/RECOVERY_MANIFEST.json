@@ -1,8 +1,8 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.2.3",
-  "generated_date": "2026-12-15",
+  "manifest_version": "0.2.4",
+  "generated_date": "2026-12-16",
   "current_baseline": {
     "edition": "Consolidated Recovery Edition 1.0",
     "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
@@ -19,7 +19,10 @@
       "Technical claim-to-source mapping incomplete",
       "Operational completeness and safety audit incomplete",
       "Baseline PDFs are preserved in ChatGPT Library but not uploaded to GitHub",
-      "Preliminary keyword indicator scan flags many chapters for manual operational-completeness review; see qa/OPERATIONAL_COMPLETENESS_SCREEN_2026-12-14.md"
+      "Preliminary keyword indicator scan flags many chapters for manual operational-completeness review; see qa/OPERATIONAL_COMPLETENESS_SCREEN_2026-12-14.md",
+      "Standalone upstream v0.10/v0.11 PDFs not located; chapters 126-155 currently trace only to text embedded in Recovery Edition 1.0",
+      "No archive-wide claim-to-source mapping or independent specialist validation",
+      "Page 2 source inventory, navigable contents, bookmarks and pagination defects remain open"
     ],
     "chapter_title_index": "155/155 titles populated; unique sequence 1–155",
     "body_heading_scan": "One body heading each for Chapters 7–155; Chapters 1–6 preserved in facsimile"
@@ -94,7 +97,7 @@
   "version": "0.2.2",
   "last_updated": "2026-12-14",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
-  "batch_012_status": "ON_HOLD_PENDING_TECHNICAL_SOURCE_AND_OPERATIONAL_SAFETY_QA",
+  "batch_012_status": "ON_HOLD_PENDING_RECOVERY_QA_AND_SOURCE_MIGRATION",
   "qa_2026_12_10": {
     "report": "qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md",
     "chapter_heading_scan": "155 headings including six preserved in original facsimile; chapters 7-155 unique and present",
@@ -392,5 +395,13 @@
       "New consolidated edition rendering and integrity verification"
     ],
     "batch_012_status": "ON_HOLD"
+  },
+  "provenance_correction_2026_12_16": {
+    "chapters": "126-155",
+    "current_classification": "RECOVERED_FROM_CONSOLIDATED_PDF_TEXT",
+    "upstream_attribution": "The consolidated edition attributes chapters 126-140 to generated v0.10 and chapters 141-155 to generated v0.11.",
+    "upstream_files_located": false,
+    "limitation": "Standalone v0.10/v0.11 PDFs were not found in the targeted Library search. Direct inspection and checksumming of those upstream artifacts have not occurred.",
+    "required_action": "Locate upstream PDFs and reconcile before upgrading source lineage."
   }
 }
