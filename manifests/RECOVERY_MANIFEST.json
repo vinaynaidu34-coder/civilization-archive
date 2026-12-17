@@ -94,8 +94,8 @@
     "Operational and safety acceptance matrix outstanding",
     "Editable derivative requires PDF layout remediation and full editorial validation"
   ],
-  "version": "0.2.2",
-  "last_updated": "2026-12-14",
+  "version": "0.2.5",
+  "last_updated": "2026-12-17",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "batch_012_status": "ON_HOLD_PENDING_RECOVERY_QA_AND_SOURCE_MIGRATION",
   "qa_2026_12_10": {
@@ -120,7 +120,8 @@
     "2026-12-13 corrective comparison: Chapters 64, 65, 79, and 94 have substantial source/PDF text-length discrepancies. Current consolidated bodies cannot be certified as complete recovered text. See corrective QA report.",
     "2026-12-13 method correction: initial discrepancy report for Chapters 64, 65, 79, and 94 was based on incorrect source boundaries/raw DIL markup and is superseded. Corrected normalized visible-text screen: 44/44 Chapters 51-94 pass. See qa/RECOVERY_QA_METHOD_CORRECTION_2026-12-13.md.",
     "2026-12-14: Corrected MASTER_INDEX.json, which had null titles for all 155 positions despite titles being present in PDF pages 3–7. Rebuilt with 155 titles; sequence 1–155 unique; PDF body scan found one heading each for Chapters 7–155. See qa/INDEX_REPAIR_QA_2026-12-14.md.",
-    "The editable derivative is not the original historical master. No new cumulative PDF was generated because technical claim mapping, source reconciliation, and operational/safety QA remain incomplete."
+    "The editable derivative is not the original historical master. No new cumulative PDF was generated because technical claim mapping, source reconciliation, and operational/safety QA remain incomplete.",
+    "2026-12-17: Reconciled provenance wording against physical page 2 and page 102. Chapters 126-155 retain the generated v0.10/v0.11 attribution explicitly stated in Recovery Edition 1.0, but standalone upstream files were not independently re-inspected. Added chapter-length triage and reaffirmed open layout/navigation and technical/safety gates."
   ],
   "source_reconciliation": {
     "status": "PARTIAL_CHAPTER_LEVEL_SCREENING",
@@ -200,8 +201,9 @@
       },
       {
         "chapters": "126-155",
-        "classification": "RECOVERED_GENERATED_ARTIFACT_TEXT",
-        "verification": "Generated-PDF text lineage only; not original editable manuscript"
+        "classification": "RECOVERED_TEXT_UPSTREAM_ATTRIBUTION_RECORDED_UPSTREAM_FILE_NOT_INDEPENDENTLY_REINSPECTED",
+        "verification": "Recovery Edition 1.0 physical page 2 and physical page 102 attribute Chapters 126-140 to generated v0.10 and 141-155 to generated v0.11; standalone upstream PDFs not independently re-inspected or checksummed in 2026-12-17 run.",
+        "caveat": "This records the consolidated edition's stated lineage, not direct verification of the upstream artifacts. Body-length screen flags Chapters 126-139 and 141-155 for source comparison."
       }
     ],
     "screening_summary": {
@@ -344,7 +346,7 @@
     "page_99": "Confirmed coherent continuation of paragraph from page 98; no missing text demonstrated; page-break inefficiency only.",
     "independent_specialist_validation": false
   },
-  "index_version": "0.1.6",
+  "index_version": "0.1.9",
   "index_repair_2026_12_14": {
     "report": "qa/INDEX_REPAIR_QA_2026-12-14.md",
     "master_index": "indexes/MASTER_INDEX.json",
@@ -403,5 +405,22 @@
     "upstream_files_located": false,
     "limitation": "Standalone v0.10/v0.11 PDFs were not found in the targeted Library search. Direct inspection and checksumming of those upstream artifacts have not occurred.",
     "required_action": "Locate upstream PDFs and reconcile before upgrading source lineage."
+  },
+  "qa_2026_12_17": {
+    "report": "qa/RECOVERY_QA_2026-12-17.md",
+    "derivative_master": "sources/ICA_Editable_Derivative_Master_v0.8.md",
+    "index_version": "0.1.9",
+    "findings": {
+      "chapter_body_headings": "149 unique headings for Chapters 7-155; no missing or duplicate numbers",
+      "chapter_length_screen": "Chapters 126-139: 90-154 extracted words; Chapter 140: 437; Chapters 141-155: 167-217. Triage flags only, not proof of truncation.",
+      "provenance": "Retains explicit v0.10/v0.11 lineage stated in Recovery Edition 1.0 while noting upstream files not independently re-inspected.",
+      "source_inventory": "Physical page 2 is malformed/clipped.",
+      "navigation": "Contents pages 3-7 lack complete page-number navigation; PDF outline/bookmarks absent; pagination restarts after facsimile.",
+      "facsimile": "7/7 original v0.1 pages previously verified pixel-identical at 72 dpi to consolidated physical pages 8-14"
+    },
+    "disposition": "NOT_APPROVED_FOR_PUBLICATION",
+    "new_cumulative_pdf_generated": false,
+    "independent_specialist_validation": false,
+    "batch_012_status": "ON_HOLD"
   }
 }
