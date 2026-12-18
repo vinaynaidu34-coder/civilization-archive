@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-18",
+  "baseline_sha256": "d9f296376f4efcd2df7f9b8aacdaebea3f94158b239c83108ab7c7b692340675",
+  "method": "pdftotext -layout; segment at Chapter N headings; remove provenance banner and running page labels; stop Chapter 155 before institutional reference register",
+  "chapter_word_counts": [
+    {
+      "range": "126-139",
+      "min": 69,
+      "max": 118
+    },
+    {
+      "chapter": 140,
+      "words": 358
+    },
+    {
+      "range": "141-154",
+      "min": 145,
+      "max": 180
+    },
+    {
+      "chapter": 155,
+      "words": 175
+    }
+  ],
+  "correction": "Prior 1,124-word Chapter 155 count included appendix material and is withdrawn.",
+  "caveat": "Word counts are triage indicators only, not evidence of truncation or technical completeness."
+}
