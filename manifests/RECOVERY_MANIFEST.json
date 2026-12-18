@@ -94,8 +94,8 @@
     "Operational and safety acceptance matrix outstanding",
     "Editable derivative requires PDF layout remediation and full editorial validation"
   ],
-  "version": "0.2.5",
-  "last_updated": "2026-12-17",
+  "version": "0.2.6",
+  "last_updated": "2026-12-18",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "batch_012_status": "ON_HOLD_PENDING_RECOVERY_QA_AND_SOURCE_MIGRATION",
   "qa_2026_12_10": {
@@ -121,7 +121,9 @@
     "2026-12-13 method correction: initial discrepancy report for Chapters 64, 65, 79, and 94 was based on incorrect source boundaries/raw DIL markup and is superseded. Corrected normalized visible-text screen: 44/44 Chapters 51-94 pass. See qa/RECOVERY_QA_METHOD_CORRECTION_2026-12-13.md.",
     "2026-12-14: Corrected MASTER_INDEX.json, which had null titles for all 155 positions despite titles being present in PDF pages 3–7. Rebuilt with 155 titles; sequence 1–155 unique; PDF body scan found one heading each for Chapters 7–155. See qa/INDEX_REPAIR_QA_2026-12-14.md.",
     "The editable derivative is not the original historical master. No new cumulative PDF was generated because technical claim mapping, source reconciliation, and operational/safety QA remain incomplete.",
-    "2026-12-17: Reconciled provenance wording against physical page 2 and page 102. Chapters 126-155 retain the generated v0.10/v0.11 attribution explicitly stated in Recovery Edition 1.0, but standalone upstream files were not independently re-inspected. Added chapter-length triage and reaffirmed open layout/navigation and technical/safety gates."
+    "2026-12-17: Reconciled provenance wording against physical page 2 and page 102. Chapters 126-155 retain the generated v0.10/v0.11 attribution explicitly stated in Recovery Edition 1.0, but standalone upstream files were not independently re-inspected. Added chapter-length triage and reaffirmed open layout/navigation and technical/safety gates.",
+    "2026-12-18: Corrected Chapter 155 word-count segmentation; 1,124-word figure withdrawn because it included the institutional reference register and recovery manifest. Chapters 126-155 were re-screened with the appendix excluded. New range: 69-118 words for 126-139, 358 for 140, 145-180 for 141-154, and 175 for 155. These are triage metrics, not proof of truncation.",
+    "2026-12-18: Chapters 126-155 provenance retains the generated v0.10/v0.11 attribution stated in Recovery Edition 1.0, while explicitly marking upstream standalone files as not independently re-inspected or checksummed."
   ],
   "source_reconciliation": {
     "status": "PARTIAL_CHAPTER_LEVEL_SCREENING",
@@ -319,11 +321,10 @@
     "reason": "Incorrect source boundary included post-chapter appendices and later messages; raw DIL markup inflated token counts."
   },
   "master_derivative": {
-    "version": "0.5",
+    "version": "0.9",
     "status": "TEXT_EXTRACTED_EDITABLE_DERIVATIVE_NOT_RECOVERED_ORIGINAL_MASTER",
-    "library_path": "/Intelligent Civilization Archive/Working Masters/ICA_Editable_Derivative_Master_v0.5.md",
-    "sha256": "9a74464e71294bc75f91a636e75753ccf412d899823fc23bd7507fae338e4ff3",
-    "previous_version": "0.4"
+    "local_file": "ICA_Editable_Derivative_Master_v0.9.md",
+    "sha256": "15941613bae98c2181f5f02e71ab2f802c1a201ab636e8a462415f009702c1f9"
   },
   "link_audit_2026_12_13": {
     "report": "sources/LINK_DESTINATION_AUDIT_2026-12-13.md",
@@ -418,6 +419,22 @@
       "navigation": "Contents pages 3-7 lack complete page-number navigation; PDF outline/bookmarks absent; pagination restarts after facsimile.",
       "facsimile": "7/7 original v0.1 pages previously verified pixel-identical at 72 dpi to consolidated physical pages 8-14"
     },
+    "disposition": "NOT_APPROVED_FOR_PUBLICATION",
+    "new_cumulative_pdf_generated": false,
+    "independent_specialist_validation": false,
+    "batch_012_status": "ON_HOLD"
+  },
+  "qa_2026_12_18": {
+    "report": "qa/RECOVERY_QA_2026-12-18.md",
+    "chapter_length_audit": "sources/CHAPTER_LENGTH_AUDIT_126-155_2026-12-18.json",
+    "findings": {
+      "chapter_126_139_words": "69-118 each",
+      "chapter_140_words": 358,
+      "chapter_141_154_words": "145-180 each",
+      "chapter_155_words": 175,
+      "prior_chapter_155_word_count": "1124; withdrawn because appendix text was included"
+    },
+    "provenance": "Chapters 126-155 retain v0.10/v0.11 attribution as stated by Recovery Edition 1.0; upstream PDFs not independently inspected or checksummed.",
     "disposition": "NOT_APPROVED_FOR_PUBLICATION",
     "new_cumulative_pdf_generated": false,
     "independent_specialist_validation": false,
