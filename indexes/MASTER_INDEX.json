@@ -1,8 +1,8 @@
 {
   "archive": "Intelligent Civilization Archive",
-  "index_version": "0.2.0",
-  "generated_date": "2026-12-18",
-  "baseline_edition": "Consolidated Recovery Edition 1.0",
+  "index_version": "0.2.1",
+  "generated_date": "2026-12-19",
+  "baseline_edition": "Consolidated Recovery Edition 1.1 — QC Working Candidate",
   "baseline_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
   "chapter_positions": 155,
   "entries": [
@@ -13,9 +13,10 @@
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Original v0.1 pages; preserve facsimile unchanged."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Original v0.1 pages; preserve facsimile unchanged.",
+      "candidate_page": 9
     },
     {
       "chapter_id": "ICA-CH-002",
@@ -24,9 +25,10 @@
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Original v0.1 pages; preserve facsimile unchanged."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Original v0.1 pages; preserve facsimile unchanged.",
+      "candidate_page": 9
     },
     {
       "chapter_id": "ICA-CH-003",
@@ -35,9 +37,10 @@
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Original v0.1 pages; preserve facsimile unchanged."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Original v0.1 pages; preserve facsimile unchanged.",
+      "candidate_page": 10
     },
     {
       "chapter_id": "ICA-CH-004",
@@ -46,9 +49,10 @@
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Original v0.1 pages; preserve facsimile unchanged."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Original v0.1 pages; preserve facsimile unchanged.",
+      "candidate_page": 11
     },
     {
       "chapter_id": "ICA-CH-005",
@@ -57,9 +61,10 @@
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Original v0.1 pages; preserve facsimile unchanged."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Original v0.1 pages; preserve facsimile unchanged.",
+      "candidate_page": 11
     },
     {
       "chapter_id": "ICA-CH-006",
@@ -68,9 +73,10 @@
       "provenance": "ORIGINAL",
       "body_status": "PRESERVED_IN_V0_1_FACSIMILE",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Original v0.1 pages; preserve facsimile unchanged."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Original v0.1 pages; preserve facsimile unchanged.",
+      "candidate_page": 12
     },
     {
       "chapter_id": "ICA-CH-007",
@@ -79,9 +85,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-008",
@@ -90,9 +97,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-009",
@@ -101,9 +109,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-010",
@@ -112,9 +121,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-011",
@@ -123,9 +133,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-012",
@@ -134,9 +145,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-013",
@@ -145,9 +157,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-014",
@@ -156,9 +169,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-015",
@@ -167,9 +181,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-016",
@@ -178,9 +193,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-017",
@@ -189,9 +205,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-018",
@@ -200,9 +217,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-019",
@@ -211,9 +229,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-020",
@@ -222,9 +241,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-021",
@@ -233,9 +253,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-022",
@@ -244,9 +265,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-023",
@@ -255,9 +277,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-024",
@@ -266,9 +289,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-025",
@@ -277,9 +301,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-026",
@@ -288,9 +313,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-027",
@@ -299,9 +325,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-028",
@@ -310,9 +337,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-029",
@@ -321,9 +349,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-030",
@@ -332,9 +361,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-031",
@@ -343,9 +373,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-032",
@@ -354,9 +385,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-033",
@@ -365,9 +397,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-034",
@@ -376,9 +409,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-035",
@@ -387,9 +421,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-036",
@@ -398,9 +433,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-037",
@@ -409,9 +445,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-038",
@@ -420,9 +457,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-039",
@@ -431,9 +469,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-040",
@@ -442,9 +481,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-041",
@@ -453,9 +493,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-042",
@@ -464,9 +505,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-043",
@@ -475,9 +517,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-044",
@@ -486,9 +529,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-045",
@@ -497,9 +541,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-046",
@@ -508,9 +553,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-047",
@@ -519,9 +565,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-048",
@@ -530,9 +577,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-049",
@@ -541,9 +589,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-050",
@@ -552,9 +601,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical summaries/scope; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical summaries/scope; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-051",
@@ -563,9 +613,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-052",
@@ -574,9 +625,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-053",
@@ -585,9 +637,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-054",
@@ -596,9 +649,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-055",
@@ -607,9 +661,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-056",
@@ -618,9 +673,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-057",
@@ -629,9 +685,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-058",
@@ -640,9 +697,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-059",
@@ -651,9 +709,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-060",
@@ -662,9 +721,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-061",
@@ -673,9 +733,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-062",
@@ -684,9 +745,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-063",
@@ -695,9 +757,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-064",
@@ -706,9 +769,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-065",
@@ -717,9 +781,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-066",
@@ -728,9 +793,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-067",
@@ -739,9 +805,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-068",
@@ -750,9 +817,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-069",
@@ -761,9 +829,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-070",
@@ -772,9 +841,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-071",
@@ -783,9 +853,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-072",
@@ -794,9 +865,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-073",
@@ -805,9 +877,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-074",
@@ -816,9 +889,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-075",
@@ -827,9 +901,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-076",
@@ -838,9 +913,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-077",
@@ -849,9 +925,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-078",
@@ -860,9 +937,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-079",
@@ -871,9 +949,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-080",
@@ -882,9 +961,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-081",
@@ -893,9 +973,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-082",
@@ -904,9 +985,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-083",
@@ -915,9 +997,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-084",
@@ -926,9 +1009,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-085",
@@ -937,9 +1021,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-086",
@@ -948,9 +1033,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-087",
@@ -959,9 +1045,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-088",
@@ -970,9 +1057,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-089",
@@ -981,9 +1069,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-090",
@@ -992,9 +1081,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-091",
@@ -1003,9 +1093,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-092",
@@ -1014,9 +1105,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-093",
@@ -1025,9 +1117,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-094",
@@ -1036,9 +1129,10 @@
       "provenance": "RECOVERED_CONVERSATION",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Historical chapter section located and bounded at the correct chapter/report boundary. Preliminary normalized visible-text comparison passed; technical, semantic, citation, visual-structure, and safety validation remain pending.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-095",
@@ -1047,9 +1141,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-096",
@@ -1058,9 +1153,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-097",
@@ -1069,9 +1165,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-098",
@@ -1080,9 +1177,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-099",
@@ -1091,9 +1189,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-100",
@@ -1102,9 +1201,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-101",
@@ -1113,9 +1213,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-102",
@@ -1124,9 +1225,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-103",
@@ -1135,9 +1237,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-104",
@@ -1146,9 +1249,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-105",
@@ -1157,9 +1261,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-106",
@@ -1168,9 +1273,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-107",
@@ -1179,9 +1285,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-108",
@@ -1190,9 +1297,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-109",
@@ -1201,9 +1309,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-110",
@@ -1212,9 +1321,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-111",
@@ -1223,9 +1333,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-112",
@@ -1234,9 +1345,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-113",
@@ -1245,9 +1357,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-114",
@@ -1256,9 +1369,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-115",
@@ -1267,9 +1381,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-116",
@@ -1278,9 +1393,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-117",
@@ -1289,9 +1405,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-118",
@@ -1300,9 +1417,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-119",
@@ -1311,9 +1429,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-120",
@@ -1322,9 +1441,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-121",
@@ -1333,9 +1453,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-122",
@@ -1344,9 +1465,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-123",
@@ -1355,9 +1477,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-124",
@@ -1366,9 +1489,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-125",
@@ -1377,9 +1501,10 @@
       "provenance": "RECONSTRUCTED",
       "body_status": "REPRESENTED_IN_RECOVERY_EDITION",
       "source_reconciliation": "PENDING",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
-      "notes": "Reconstructed from historical chapter map; not original recovered wording."
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
+      "notes": "Reconstructed from historical chapter map; not original recovered wording.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-126",
@@ -1388,10 +1513,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-127",
@@ -1400,10 +1526,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-128",
@@ -1412,10 +1539,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-129",
@@ -1424,10 +1552,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-130",
@@ -1436,10 +1565,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-131",
@@ -1448,10 +1578,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-132",
@@ -1460,10 +1591,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-133",
@@ -1472,10 +1604,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-134",
@@ -1484,10 +1617,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-135",
@@ -1496,10 +1630,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-136",
@@ -1508,10 +1643,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-137",
@@ -1520,10 +1656,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-138",
@@ -1532,10 +1669,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-139",
@@ -1544,10 +1682,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-140",
@@ -1556,10 +1695,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-141",
@@ -1568,10 +1708,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-142",
@@ -1580,10 +1721,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-143",
@@ -1592,10 +1734,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-144",
@@ -1604,10 +1747,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-145",
@@ -1616,10 +1760,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-146",
@@ -1628,10 +1773,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-147",
@@ -1640,10 +1786,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-148",
@@ -1652,10 +1799,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-149",
@@ -1664,10 +1812,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-150",
@@ -1676,10 +1825,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-151",
@@ -1688,10 +1838,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-152",
@@ -1700,10 +1851,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-153",
@@ -1712,10 +1864,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-154",
@@ -1724,10 +1877,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     },
     {
       "chapter_id": "ICA-CH-155",
@@ -1736,10 +1890,11 @@
       "provenance": "RECOVERED_TEXT_WITH_UPSTREAM_ATTRIBUTION_NOT_INDEPENDENTLY_REINSPECTED",
       "body_status": "PRESENT_IN_RECOVERY_EDITION_1_0_TEXT",
       "source_reconciliation": "UPSTREAM_ARTIFACT_NOT_LOCATED",
-      "technical_source_qa": "PENDING",
-      "editorial_qa": "PENDING",
+      "technical_source_qa": "PENDING_CLAIM_LEVEL_MAPPING",
+      "editorial_qa": "PENDING_FINAL_REVIEW",
       "notes": "Recovery Edition 1.0 attributes this chapter to generated v0.10 (126-140) or v0.11 (141-155); standalone upstream PDF not independently inspected or checksummed. Chapter-length screen is triage only; source comparison required.",
-      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated."
+      "source_basis": "Chapter text is present in Consolidated Recovery Edition 1.0. Its internal provenance note attributes it to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the searched Library. Upstream artifact lineage is therefore uncorroborated.",
+      "candidate_page": 14
     }
   ],
   "note": "This is a migration index, not a claim that all chapter content has been independently revalidated. Titles and detailed source locators must be reconciled from source materials.",
@@ -1786,10 +1941,13 @@
     "toc_titles": 155,
     "unique_toc_numbers": 155,
     "expected_sequence": "1–155",
-    "body_heading_occurrences_7_155": 149,
+    "body_heading_counts_7_155": "one per chapter",
     "missing_body_headings_7_155": [],
     "duplicate_body_headings_7_155": [],
-    "note": "PDF text scan found exactly one body heading for each chapter 7–155; chapters 1–6 are preserved in the v0.1 facsimile."
+    "facsimile_pages_pixel_identical": "7/7 at 72 dpi",
+    "candidate_physical_pages": 104,
+    "candidate_pdf_bookmarks": 155,
+    "bookmark_target_mismatches": 0
   },
   "notes": [
     "Chapter titles populated from Recovery Edition 1.0 physical pages 3–7; all 155 numbers are unique and sequential.",
@@ -1798,7 +1956,8 @@
     "Chapters 7–50 remain reconstructed despite batch-level historical reports because one-to-one original chapter manuscripts are not established.",
     "Chapters 95–125 remain reconstructed; Chapters 126–155 are text recovered from generated PDFs, not original editable manuscripts.",
     "2026-12-16: Chapters 126-155 provenance corrected to RECOVERED_FROM_CONSOLIDATED_PDF_TEXT. The consolidated edition attributes them to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the targeted Library search. Direct inspection of those upstream artifacts has not occurred.",
-    "2026-12-17 provenance reconciliation: retained Recovery Edition 1.0's documented v0.10/v0.11 attribution for Chapters 126-155, while explicitly recording that standalone upstream files were not independently re-inspected. Body-length screen flags Chapters 126-139 (90-154 extracted words) and 141-155 (167-217) for direct source comparison; screening is not proof of truncation."
+    "2026-12-17 provenance reconciliation: retained Recovery Edition 1.0's documented v0.10/v0.11 attribution for Chapters 126-155, while explicitly recording that standalone upstream files were not independently re-inspected. Body-length screen flags Chapters 126-139 (90-154 extracted words) and 141-155 (167-217) for direct source comparison; screening is not proof of truncation.",
+    "2026-12-19: actual Library PDFs inspected; source inventory and TOC navigation repaired in 1.1 QC candidate; continuous pagination and 155 bookmarks; candidate is not publication-approved."
   ],
   "latest_qa": {
     "date": "2026-12-15",
