@@ -439,9 +439,10 @@
   },
   "qa_2026_12_19": {
     "report": "qa/RECOVERY_QA_2026-12-19.md",
-    "candidate_pdf": "candidate-pdf/Intelligent_Civilization_Archive_Recovery_Edition_1.1_QC_Working_Candidate.pdf",
+    "candidate_pdf": "candidate-pdf/README_2026-12-19.md",
     "derivative_master": "sources/ICA_Editable_Derivative_Master_v1.0.md",
     "index_version": "0.2.1",
+    "candidate_sha256": "c8b71e6c314b8d7c07345d7fd2e16cbad6f55baced71b8016f090d27427cc787",
     "findings": {
       "baseline_physical_pages": 102,
       "chapter_positions": 155,
@@ -450,7 +451,7 @@
       "facsimile_pages_pixel_identical": "7/7",
       "source_inventory": "clipped/overlapping baseline page 2 corrected",
       "contents": "page-numbered TOC and 155 bookmarks added",
-      "continuous_pagination": true,
+      "pagination": "physical PDF page references/bookmarks; original printed labels retained",
       "claim_source_pilot": "OSHA, NFPA, NIST, ASHRAE"
     },
     "disposition": "NOT_APPROVED_FOR_PUBLICATION",
