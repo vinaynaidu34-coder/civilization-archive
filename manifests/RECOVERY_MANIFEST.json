@@ -1,31 +1,21 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.2.4",
-  "generated_date": "2026-12-16",
+  "manifest_version": "0.2.7",
+  "generated_date": "2026-12-19",
   "current_baseline": {
-    "edition": "Consolidated Recovery Edition 1.0",
+    "edition": "Consolidated Recovery Edition 1.1 — QC Working Candidate",
     "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
-    "physical_pages": 102,
+    "physical_pages": 104,
     "represented_chapter_positions": 155,
     "known_qa_gaps": [
-      "Editable master is a text-extracted derivative, not the recovered original master",
-      "Malformed source inventory on physical page 2 requires re-typesetting",
-      "Page-numbered contents and PDF bookmarks incomplete",
-      "Chapter-level source reconciliation for Chapters 7–50 incomplete",
-      "Chapters 51–94 have preliminary visible-text comparison only; semantic and technical validation pending",
-      "Chapters 95–125 remain reconstructed; full source manuscripts not located",
-      "Chapters 126–155 source lineage is generated-PDF text; original editable manuscripts not established",
-      "Technical claim-to-source mapping incomplete",
-      "Operational completeness and safety audit incomplete",
-      "Baseline PDFs are preserved in ChatGPT Library but not uploaded to GitHub",
-      "Preliminary keyword indicator scan flags many chapters for manual operational-completeness review; see qa/OPERATIONAL_COMPLETENESS_SCREEN_2026-12-14.md",
-      "Standalone upstream v0.10/v0.11 PDFs not located; chapters 126-155 currently trace only to text embedded in Recovery Edition 1.0",
-      "No archive-wide claim-to-source mapping or independent specialist validation",
-      "Page 2 source inventory, navigable contents, bookmarks and pagination defects remain open"
+      "Upstream v0.10/v0.11 PDFs not independently re-inspected",
+      "Full original v0.2-v0.4 source manuscripts not located",
+      "Chapter-level semantic and technical claim mapping incomplete",
+      "Manual operational and safety acceptance incomplete",
+      "No independent specialist validation"
     ],
-    "chapter_title_index": "155/155 titles populated; unique sequence 1–155",
-    "body_heading_scan": "One body heading each for Chapters 7–155; Chapters 1–6 preserved in facsimile"
+    "preservation": "Recovery Edition 1.0 and original v0.1 remain immutable."
   },
   "provenance_policy": {
     "original": "ORIGINAL",
@@ -439,5 +429,33 @@
     "new_cumulative_pdf_generated": false,
     "independent_specialist_validation": false,
     "batch_012_status": "ON_HOLD"
+  },
+  "provenance_correction_2026_12_19": {
+    "chapters": "126-155",
+    "current_classification": "RECOVERED_TEXT_WITH_UPSTREAM_ARTIFACT_ATTRIBUTION_RECORDED_IN_RECOVERY_EDITION_1_0",
+    "upstream_attribution": "Chapters 126-140 attributed to generated v0.10; Chapters 141-155 attributed to generated v0.11.",
+    "upstream_files_located": false,
+    "limitation": "Standalone upstream PDFs not independently re-inspected or checksummed; attribution is recorded, not independently verified."
+  },
+  "qa_2026_12_19": {
+    "report": "qa/RECOVERY_QA_2026-12-19.md",
+    "candidate_pdf": "candidate-pdf/Intelligent_Civilization_Archive_Recovery_Edition_1.1_QC_Working_Candidate.pdf",
+    "derivative_master": "sources/ICA_Editable_Derivative_Master_v1.0.md",
+    "index_version": "0.2.1",
+    "findings": {
+      "baseline_physical_pages": 102,
+      "chapter_positions": 155,
+      "body_headings_7_155": 149,
+      "duplicate_or_missing_body_headings": 0,
+      "facsimile_pages_pixel_identical": "7/7",
+      "source_inventory": "clipped/overlapping baseline page 2 corrected",
+      "contents": "page-numbered TOC and 155 bookmarks added",
+      "continuous_pagination": true,
+      "claim_source_pilot": "OSHA, NFPA, NIST, ASHRAE"
+    },
+    "disposition": "NOT_APPROVED_FOR_PUBLICATION",
+    "candidate_pdf_generated_and_verified": true,
+    "independent_specialist_validation": false,
+    "batch_012_status": "ON_HOLD_PENDING_FINAL_QA"
   }
 }
