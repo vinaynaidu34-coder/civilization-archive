@@ -1947,7 +1947,8 @@
     "facsimile_pages_pixel_identical": "7/7 at 72 dpi",
     "candidate_physical_pages": 104,
     "candidate_pdf_bookmarks": 155,
-    "bookmark_target_mismatches": 0
+    "bookmark_target_mismatches": 0,
+    "pagination_model": "Physical PDF page references/bookmarks; original source-internal printed labels retained."
   },
   "notes": [
     "Chapter titles populated from Recovery Edition 1.0 physical pages 3–7; all 155 numbers are unique and sequential.",
@@ -1957,7 +1958,8 @@
     "Chapters 95–125 remain reconstructed; Chapters 126–155 are text recovered from generated PDFs, not original editable manuscripts.",
     "2026-12-16: Chapters 126-155 provenance corrected to RECOVERED_FROM_CONSOLIDATED_PDF_TEXT. The consolidated edition attributes them to generated v0.10/v0.11 PDFs, but standalone upstream PDFs were not located in the targeted Library search. Direct inspection of those upstream artifacts has not occurred.",
     "2026-12-17 provenance reconciliation: retained Recovery Edition 1.0's documented v0.10/v0.11 attribution for Chapters 126-155, while explicitly recording that standalone upstream files were not independently re-inspected. Body-length screen flags Chapters 126-139 (90-154 extracted words) and 141-155 (167-217) for direct source comparison; screening is not proof of truncation.",
-    "2026-12-19: actual Library PDFs inspected; source inventory and TOC navigation repaired in 1.1 QC candidate; continuous pagination and 155 bookmarks; candidate is not publication-approved."
+    "2026-12-19: actual Library PDFs inspected; source inventory and TOC navigation repaired in 1.1 QC candidate; continuous pagination and 155 bookmarks; candidate is not publication-approved.",
+    "2026-12-19: actual Library PDFs inspected; source inventory and contents navigation repaired in provisional candidate; 155 bookmarks; original source-internal page labels retained."
   ],
   "latest_qa": {
     "date": "2026-12-15",
@@ -1983,5 +1985,6 @@
     "new_cumulative_pdf_generated": false,
     "independent_specialist_validation": false,
     "batch_012_status": "ON_HOLD_PENDING_RECOVERY_QA"
-  }
+  },
+  "candidate_sha256": "c8b71e6c314b8d7c07345d7fd2e16cbad6f55baced71b8016f090d27427cc787"
 }
