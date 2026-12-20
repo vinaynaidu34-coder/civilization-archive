@@ -1,10 +1,10 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.2.7",
-  "generated_date": "2026-12-19",
+  "manifest_version": "0.2.8",
+  "generated_date": "2026-12-20",
   "current_baseline": {
-    "edition": "Consolidated Recovery Edition 1.1 — QC Working Candidate",
+    "edition": "Consolidated Recovery Edition 1.1.1 — QC Working Candidate",
     "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
     "physical_pages": 104,
     "represented_chapter_positions": 155,
@@ -15,7 +15,8 @@
       "Manual operational and safety acceptance incomplete",
       "No independent specialist validation"
     ],
-    "preservation": "Recovery Edition 1.0 and original v0.1 remain immutable."
+    "preservation": "Recovery Edition 1.0 and original v0.1 remain immutable.",
+    "candidate_sha256": "9655d92250380d46bfc8422f5c0e9279ef643098c0d1f957a07fdcbdfb749067"
   },
   "provenance_policy": {
     "original": "ORIGINAL",
@@ -458,5 +459,25 @@
     "candidate_pdf_generated_and_verified": true,
     "independent_specialist_validation": false,
     "batch_012_status": "ON_HOLD_PENDING_FINAL_QA"
-  }
+  },
+  "latest_qa": {
+    "date": "2026-12-20",
+    "finding": "All 155 bookmarks in candidate 1.1 were one page early; corrected in candidate 1.1.1.",
+    "checks": {
+      "chapter_headings": "155 unique and sequential",
+      "contents_page_references": "155/155 verified",
+      "bookmarks": "155/155 destinations verified",
+      "original_v0_1_facsimile": "7/7 pages pixel-identical at 72 dpi",
+      "uri_annotations": 34,
+      "unique_uri_destinations": 32,
+      "links_opened": 6
+    },
+    "disposition": "QC working candidate only; not final publication-approved."
+  },
+  "known_qa_gaps": [
+    "Full claim-to-source mapping remains incomplete; only 6 of 32 unique URI destinations opened in the 20 December audit.",
+    "Chapters 51–94 have only preliminary normalized visible-text comparison; semantic, figure/table and technical checks remain open.",
+    "Chapters 126–155 carry v0.10/v0.11 attribution recorded in Recovery Edition 1.0; standalone upstream PDFs not independently re-inspected.",
+    "No independent specialist validation has occurred."
+  ]
 }
