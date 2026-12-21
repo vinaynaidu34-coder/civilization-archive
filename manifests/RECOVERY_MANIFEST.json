@@ -120,7 +120,8 @@
     "2026-12-21: 51–94 source text is present in recovered archive-specific transcripts and 44/44 preliminary normalized visible-text comparisons pass. Do not overstate as semantic or technical validation.",
     "2026-12-21: Operational indicator scan reveals substantial manual review needs: 79/149 no explicit safety indicator, 101/149 no explicit dependencies, 101/149 no explicit uncertainty, 142/149 no per-chapter reference heading.",
     "2026-12-21: Candidate 1.2 uploaded to Library and preserved; immutable Recovery Edition 1.0 and original v0.1 retained. No binary candidate PDF uploaded to GitHub.",
-    "2026-12-21 correction: The 19 December pilot incorrectly assigned NIST TN 1297 to Chapter 27, NFPA 70E to Chapter 131, and ASHRAE Chapter 47 to Chapter 147. Candidate 1.2 visibly marks that prior page superseded and supplies corrected scope: NIST TN 1297 to Chapter 3; ASHRAE Chapter 47 limited to heat-exchanger examples in Chapter 27; NFPA 70E workplace safe-work guidance only."
+    "2026-12-21 correction: The 19 December pilot incorrectly assigned NIST TN 1297 to Chapter 27, NFPA 70E to Chapter 131, and ASHRAE Chapter 47 to Chapter 147. Candidate 1.2 visibly marks that prior page superseded and supplies corrected scope: NIST TN 1297 to Chapter 3; ASHRAE Chapter 47 limited to heat-exchanger examples in Chapter 27; NFPA 70E workplace safe-work guidance only.",
+    "2026-12-21: Corrected pilot claim-source register and derivative-master addendum committed to GitHub; scope-limited claim support is recorded and unsupported Chapter 131 relaying claims remain open."
   ],
   "source_reconciliation": {
     "status": "PARTIAL_CHAPTER_LEVEL_SCREENING",
@@ -480,7 +481,10 @@
     },
     "disposition": "STRUCTURALLY_CORRECTED_QC_CANDIDATE_NOT_PUBLICATION_APPROVED",
     "independent_specialist_validation": false,
-    "mapping_correction": "NIST TN 1297 supports Chapter 3; ASHRAE Chapter 47 is limited supplementary material for Chapter 27; NFPA 70E is workplace electrical safe-work guidance, not relay or grounding design support."
+    "mapping_correction": "NIST TN 1297 supports Chapter 3; ASHRAE Chapter 47 is limited supplementary material for Chapter 27; NFPA 70E is workplace electrical safe-work guidance, not relay or grounding design support.",
+    "technical_source_register": "sources/TECHNICAL_CLAIM_SOURCE_REGISTER_2026-12-21.json",
+    "qa_register": "qa/ICA_QA_REGISTER_2026-12-21.json",
+    "editable_master_addendum": "sources/ICA_Editable_Derivative_Master_v1.2_ADDENDUM.md"
   },
   "known_qa_gaps": [
     "Full claim-to-source mapping remains incomplete; only 6 of 32 unique URI destinations opened in the 20 December audit.",
