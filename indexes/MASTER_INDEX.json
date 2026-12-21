@@ -1967,7 +1967,8 @@
     "2026-12-21: Chapters 51–94 retain recovered-conversation provenance with 44/44 preliminary normalized visible-text matches (minimum sequence similarity 0.96; token ratio 0.923–1.019); this is not semantic or technical validation.",
     "2026-12-21: Candidate 1.1 bookmarks were one page early; local 1.1.1 bookmarks were one page late. Both prior claims of corrected bookmarks are withdrawn. Candidate 1.2 now has 155/155 correctly mapped physical-page bookmarks and 155/155 TOC page references.",
     "2026-12-21: Operational indicator screen of 149 bodies: practical procedures 90, dependencies 48, failure modes 109, safety 70, uncertainty 48, per-chapter reference headings 7. Keyword triage only; manual acceptance remains open.",
-    "2026-12-21: Recovery Edition 1.2 QC candidate is 108 pages; 34 URI annotations / 32 unique destinations; candidate SHA-256 e111b1507003ae8421a06ccfdf15011dbbbf782abc5fb1e7ef75fcbaa5984668. Publication not approved; Batch 012 on hold."
+    "2026-12-21: Recovery Edition 1.2 QC candidate is 108 pages; 34 URI annotations / 32 unique destinations; candidate SHA-256 e111b1507003ae8421a06ccfdf15011dbbbf782abc5fb1e7ef75fcbaa5984668. Publication not approved; Batch 012 on hold.",
+    "2026-12-21 mapping correction: prior pilot page 104 assigned NIST TN 1297 to Chapter 27, NFPA 70E to Chapter 131, and ASHRAE Chapter 47 to Chapter 147. These mappings were inaccurate. NIST TN 1297 supports Chapter 3; ASHRAE Chapter 47 is limited supplementary material for Chapter 27; NFPA 70E is workplace electrical safe-work guidance, not protection-relay or grounding design support. Candidate 1.2 marks the old pilot page superseded."
   ],
   "latest_qa": {
     "date": "2026-12-20",
@@ -2002,5 +2003,5 @@
     "independent_specialist_validation": false,
     "batch_012_status": "ON_HOLD_PENDING_RECOVERY_QA"
   },
-  "candidate_sha256": "e111b1507003ae8421a06ccfdf15011dbbbf782abc5fb1e7ef75fcbaa5984668"
+  "candidate_sha256": "9228bfe1951563f29eeff65e0e0702f521a204a3abf1b8ab86a2703d30638d21"
 }
