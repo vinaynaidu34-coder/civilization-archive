@@ -32,3 +32,10 @@ The 29 baseline URI destinations were audited on 13 December with no confirmed d
 Locate v0.10/v0.11 and Batch 008/009 source artifacts; maintain reconstructed labels for unsupported chapters; map technical claims to exact current primary/institutional passages; manually review safety, dependencies, failure modes, uncertainty, procedures and stop-work criteria; inspect figures/tables/equations; obtain specialist review where warranted. No independent specialist validation has occurred.
 
 Candidate PDF is preserved in the ChatGPT Library under `/Intelligent Civilization Archive/Candidate Editions/`. It is not uploaded as a binary to GitHub.
+
+
+## Technical-source mapping correction — 21 December 2026
+
+The prior 19 December pilot page 104 incorrectly assigned NIST TN 1297 to Chapter 27, NFPA 70E to Chapter 131, and ASHRAE Chapter 47 to Chapter 147. These mappings are withdrawn. NIST TN 1297 supports Chapter 3 (Measurement, standards, and metrology). ASHRAE Chapter 47 is a limited supplementary source for heat-exchanger examples within Chapter 27 (Thermal physics), not Chapter 147 (Thermo-mechanical systems and heat engines). NFPA 70E is workplace electrical safe-work guidance; it does not substantiate protection-relaying design in Chapter 131 or grounding design in Chapter 137. The historical page is retained but visibly marked superseded in candidate 1.2.
+
+Updated candidate SHA-256: `9228bfe1951563f29eeff65e0e0702f521a204a3abf1b8ab86a2703d30638d21`.
