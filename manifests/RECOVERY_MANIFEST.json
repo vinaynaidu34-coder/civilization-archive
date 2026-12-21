@@ -17,7 +17,7 @@
       "No independent specialist validation"
     ],
     "preservation": "Recovery Edition 1.0 and original v0.1 remain immutable.",
-    "candidate_sha256": "e111b1507003ae8421a06ccfdf15011dbbbf782abc5fb1e7ef75fcbaa5984668"
+    "candidate_sha256": "9228bfe1951563f29eeff65e0e0702f521a204a3abf1b8ab86a2703d30638d21"
   },
   "provenance_policy": {
     "original": "ORIGINAL",
@@ -119,7 +119,8 @@
     "2026-12-21: The 20 December bookmark correction claim is superseded. Actual check found 1.1 bookmarks one page early and local 1.1.1 bookmarks one page late. Candidate 1.2 has 155/155 bookmark destinations verified against actual physical chapter heading pages.",
     "2026-12-21: 51–94 source text is present in recovered archive-specific transcripts and 44/44 preliminary normalized visible-text comparisons pass. Do not overstate as semantic or technical validation.",
     "2026-12-21: Operational indicator scan reveals substantial manual review needs: 79/149 no explicit safety indicator, 101/149 no explicit dependencies, 101/149 no explicit uncertainty, 142/149 no per-chapter reference heading.",
-    "2026-12-21: Candidate 1.2 uploaded to Library and preserved; immutable Recovery Edition 1.0 and original v0.1 retained. No binary candidate PDF uploaded to GitHub."
+    "2026-12-21: Candidate 1.2 uploaded to Library and preserved; immutable Recovery Edition 1.0 and original v0.1 retained. No binary candidate PDF uploaded to GitHub.",
+    "2026-12-21 correction: The 19 December pilot incorrectly assigned NIST TN 1297 to Chapter 27, NFPA 70E to Chapter 131, and ASHRAE Chapter 47 to Chapter 147. Candidate 1.2 visibly marks that prior page superseded and supplies corrected scope: NIST TN 1297 to Chapter 3; ASHRAE Chapter 47 limited to heat-exchanger examples in Chapter 27; NFPA 70E workplace safe-work guidance only."
   ],
   "source_reconciliation": {
     "status": "PARTIAL_CHAPTER_LEVEL_SCREENING",
@@ -458,7 +459,7 @@
     "date": "2026-12-21",
     "candidate": "Consolidated Recovery Edition 1.2 - QC Working Candidate",
     "candidate_path": "/Intelligent Civilization Archive/Candidate Editions/Intelligent_Civilization_Archive_Recovery_Edition_1.2_QC_Working_Candidate.pdf",
-    "candidate_sha256": "e111b1507003ae8421a06ccfdf15011dbbbf782abc5fb1e7ef75fcbaa5984668",
+    "candidate_sha256": "9228bfe1951563f29eeff65e0e0702f521a204a3abf1b8ab86a2703d30638d21",
     "physical_pages": 108,
     "chapter_headings": 155,
     "toc_page_reference_mismatches": 0,
@@ -478,7 +479,8 @@
       "per_chapter_reference_heading": 7
     },
     "disposition": "STRUCTURALLY_CORRECTED_QC_CANDIDATE_NOT_PUBLICATION_APPROVED",
-    "independent_specialist_validation": false
+    "independent_specialist_validation": false,
+    "mapping_correction": "NIST TN 1297 supports Chapter 3; ASHRAE Chapter 47 is limited supplementary material for Chapter 27; NFPA 70E is workplace electrical safe-work guidance, not relay or grounding design support."
   },
   "known_qa_gaps": [
     "Full claim-to-source mapping remains incomplete; only 6 of 32 unique URI destinations opened in the 20 December audit.",
