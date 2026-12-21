@@ -1,22 +1,23 @@
 {
   "archive": "Intelligent Civilization Archive",
   "repository": "vinaynaidu34-coder/civilization-archive",
-  "manifest_version": "0.2.8",
-  "generated_date": "2026-12-20",
+  "manifest_version": "0.2.9",
+  "generated_date": "2026-12-21",
   "current_baseline": {
-    "edition": "Consolidated Recovery Edition 1.1.1 — QC Working Candidate",
+    "edition": "Consolidated Recovery Edition 1.2 - QC Working Candidate",
     "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
-    "physical_pages": 104,
+    "physical_pages": 108,
     "represented_chapter_positions": 155,
     "known_qa_gaps": [
-      "Upstream v0.10/v0.11 PDFs not independently re-inspected",
-      "Full original v0.2-v0.4 source manuscripts not located",
+      "Standalone v0.10/v0.11 source PDFs not independently re-inspected",
+      "Batch 008/009 full source manuscripts not located; Chapters 95–125 remain reconstructed",
+      "Chapters 7–50 reconstructed; no one-to-one original chapter manuscripts located",
       "Chapter-level semantic and technical claim mapping incomplete",
-      "Manual operational and safety acceptance incomplete",
+      "Manual safety, dependencies, failure-mode, uncertainty and operational acceptance incomplete",
       "No independent specialist validation"
     ],
     "preservation": "Recovery Edition 1.0 and original v0.1 remain immutable.",
-    "candidate_sha256": "9655d92250380d46bfc8422f5c0e9279ef643098c0d1f957a07fdcbdfb749067"
+    "candidate_sha256": "e111b1507003ae8421a06ccfdf15011dbbbf782abc5fb1e7ef75fcbaa5984668"
   },
   "provenance_policy": {
     "original": "ORIGINAL",
@@ -37,7 +38,7 @@
   "next_batch": {
     "id": "012",
     "title": "Thermal Engineering, Heat Transfer and Industrial Process Systems",
-    "status": "ON_HOLD_PENDING_TECHNICAL_SOURCE_AND_OPERATIONAL_SAFETY_QA"
+    "status": "ON_HOLD_PENDING_EDITORIAL_AND_TECHNICAL_SOURCE_ACCEPTANCE"
   },
   "repository_setup": {
     "initialized": true,
@@ -85,10 +86,10 @@
     "Operational and safety acceptance matrix outstanding",
     "Editable derivative requires PDF layout remediation and full editorial validation"
   ],
-  "version": "0.2.6",
-  "last_updated": "2026-12-18",
+  "version": "0.2.9",
+  "last_updated": "2026-12-21",
   "recovery_edition_1_0_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
-  "batch_012_status": "ON_HOLD_PENDING_RECOVERY_QA_AND_SOURCE_MIGRATION",
+  "batch_012_status": "ON_HOLD_PENDING_RECOVERY_QA_AND_TECHNICAL_SOURCE_ACCEPTANCE",
   "qa_2026_12_10": {
     "report": "qa/RECOVERY_EDITION_1.0_QA_2026-12-10.md",
     "chapter_heading_scan": "155 headings including six preserved in original facsimile; chapters 7-155 unique and present",
@@ -114,7 +115,11 @@
     "The editable derivative is not the original historical master. No new cumulative PDF was generated because technical claim mapping, source reconciliation, and operational/safety QA remain incomplete.",
     "2026-12-17: Reconciled provenance wording against physical page 2 and page 102. Chapters 126-155 retain the generated v0.10/v0.11 attribution explicitly stated in Recovery Edition 1.0, but standalone upstream files were not independently re-inspected. Added chapter-length triage and reaffirmed open layout/navigation and technical/safety gates.",
     "2026-12-18: Corrected Chapter 155 word-count segmentation; 1,124-word figure withdrawn because it included the institutional reference register and recovery manifest. Chapters 126-155 were re-screened with the appendix excluded. New range: 69-118 words for 126-139, 358 for 140, 145-180 for 141-154, and 175 for 155. These are triage metrics, not proof of truncation.",
-    "2026-12-18: Chapters 126-155 provenance retains the generated v0.10/v0.11 attribution stated in Recovery Edition 1.0, while explicitly marking upstream standalone files as not independently re-inspected or checksummed."
+    "2026-12-18: Chapters 126-155 provenance retains the generated v0.10/v0.11 attribution stated in Recovery Edition 1.0, while explicitly marking upstream standalone files as not independently re-inspected or checksummed.",
+    "2026-12-21: The 20 December bookmark correction claim is superseded. Actual check found 1.1 bookmarks one page early and local 1.1.1 bookmarks one page late. Candidate 1.2 has 155/155 bookmark destinations verified against actual physical chapter heading pages.",
+    "2026-12-21: 51–94 source text is present in recovered archive-specific transcripts and 44/44 preliminary normalized visible-text comparisons pass. Do not overstate as semantic or technical validation.",
+    "2026-12-21: Operational indicator scan reveals substantial manual review needs: 79/149 no explicit safety indicator, 101/149 no explicit dependencies, 101/149 no explicit uncertainty, 142/149 no per-chapter reference heading.",
+    "2026-12-21: Candidate 1.2 uploaded to Library and preserved; immutable Recovery Edition 1.0 and original v0.1 retained. No binary candidate PDF uploaded to GitHub."
   ],
   "source_reconciliation": {
     "status": "PARTIAL_CHAPTER_LEVEL_SCREENING",
@@ -168,35 +173,24 @@
         "verification": "7/7 pages pixel-identical at 72 dpi"
       },
       {
-        "chapters": "7-18",
-        "classification": "RECONSTRUCTED_WITH_BATCH_REPORT_EVIDENCE",
-        "verification": "One-to-one full chapter source not established"
-      },
-      {
-        "chapters": "19-31",
-        "classification": "RECONSTRUCTED_WITH_BATCH_REPORT_EVIDENCE",
-        "verification": "One-to-one full chapter source not established"
-      },
-      {
-        "chapters": "32-50",
-        "classification": "RECONSTRUCTED_WITH_BATCH_REPORT_EVIDENCE",
-        "verification": "One-to-one full chapter source not established"
+        "chapters": "7-50",
+        "classification": "RECONSTRUCTED",
+        "verification": "Batch 002–004 reports/topic evidence; no one-to-one original chapter manuscript match"
       },
       {
         "chapters": "51-94",
         "classification": "RECOVERED_CONVERSATION_TEXT_PRELIMINARY_VISIBLE_TEXT_MATCH_PASSED",
-        "verification": "44/44 chapters passed normalized visible-text screen; not technical or safety validation"
+        "verification": "44/44 normalized visible-text comparisons; minimum sequence similarity 0.96; token ratio 0.923–1.019; no semantic/technical validation"
       },
       {
         "chapters": "95-125",
         "classification": "RECONSTRUCTED",
-        "verification": "Full original chapter reports not located"
+        "verification": "Batch 008/009 full manuscripts not located"
       },
       {
         "chapters": "126-155",
-        "classification": "RECOVERED_TEXT_UPSTREAM_ATTRIBUTION_RECORDED_UPSTREAM_FILE_NOT_INDEPENDENTLY_REINSPECTED",
-        "verification": "Recovery Edition 1.0 physical page 2 and physical page 102 attribute Chapters 126-140 to generated v0.10 and 141-155 to generated v0.11; standalone upstream PDFs not independently re-inspected or checksummed in 2026-12-17 run.",
-        "caveat": "This records the consolidated edition's stated lineage, not direct verification of the upstream artifacts. Body-length screen flags Chapters 126-139 and 141-155 for source comparison."
+        "classification": "RECOVERED_TEXT_WITH_RECORDED_UPSTREAM_ATTRIBUTION",
+        "verification": "Recovery Edition 1.0 attributes 126–140 to v0.10 and 141–155 to v0.11; standalone upstream PDFs not independently re-inspected"
       }
     ],
     "screening_summary": {
@@ -461,18 +455,30 @@
     "batch_012_status": "ON_HOLD_PENDING_FINAL_QA"
   },
   "latest_qa": {
-    "date": "2026-12-20",
-    "finding": "All 155 bookmarks in candidate 1.1 were one page early; corrected in candidate 1.1.1.",
-    "checks": {
-      "chapter_headings": "155 unique and sequential",
-      "contents_page_references": "155/155 verified",
-      "bookmarks": "155/155 destinations verified",
-      "original_v0_1_facsimile": "7/7 pages pixel-identical at 72 dpi",
-      "uri_annotations": 34,
-      "unique_uri_destinations": 32,
-      "links_opened": 6
+    "date": "2026-12-21",
+    "candidate": "Consolidated Recovery Edition 1.2 - QC Working Candidate",
+    "candidate_path": "/Intelligent Civilization Archive/Candidate Editions/Intelligent_Civilization_Archive_Recovery_Edition_1.2_QC_Working_Candidate.pdf",
+    "candidate_sha256": "e111b1507003ae8421a06ccfdf15011dbbbf782abc5fb1e7ef75fcbaa5984668",
+    "physical_pages": 108,
+    "chapter_headings": 155,
+    "toc_page_reference_mismatches": 0,
+    "bookmarks": 155,
+    "bookmark_target_mismatches": 0,
+    "facsimile_pages_pixel_identical": "7/7",
+    "uri_annotations": 34,
+    "unique_uri_destinations": 32,
+    "chapters_51_94_preliminary_text_passes": "44/44",
+    "operational_screen": {
+      "chapters_screened": 149,
+      "practical_procedure": 90,
+      "dependencies": 48,
+      "failure_modes": 109,
+      "safety": 70,
+      "uncertainty": 48,
+      "per_chapter_reference_heading": 7
     },
-    "disposition": "QC working candidate only; not final publication-approved."
+    "disposition": "STRUCTURALLY_CORRECTED_QC_CANDIDATE_NOT_PUBLICATION_APPROVED",
+    "independent_specialist_validation": false
   },
   "known_qa_gaps": [
     "Full claim-to-source mapping remains incomplete; only 6 of 32 unique URI destinations opened in the 20 December audit.",
