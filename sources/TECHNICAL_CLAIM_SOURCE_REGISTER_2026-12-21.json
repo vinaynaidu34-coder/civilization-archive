@@ -1,0 +1,76 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "assessment_date": "2026-12-21",
+  "status": "PILOT_ONLY_NOT_ARCHIVE_WIDE_VALIDATION",
+  "records": [
+    {
+      "chapter": 3,
+      "chapter_title": "Measurement, standards, and metrology",
+      "claim_scope": "Measurement results are estimates and should be accompanied by quantitative uncertainty; NIST TN 1297 describes Type A and Type B evaluation and combined/expanded uncertainty.",
+      "source": "NIST Technical Note 1297, Section 2 and linked sections 3-7",
+      "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty",
+      "authority": "National Institute of Standards and Technology",
+      "accessed": "2026-12-21",
+      "support_status": "DIRECT_SCOPE_MATCH_FOR_GENERAL_METROLOGY_CLAIM",
+      "limitations": "Does not validate every measurement procedure in the archive; each method, measurand, model and uncertainty budget requires case-specific treatment."
+    },
+    {
+      "chapter": 27,
+      "chapter_title": "Thermal physics: temperature, heat, and transfer",
+      "claim_scope": "Heat exchangers transfer energy between fluids due to temperature difference; sensible/latent heat and exchanger types, components and selection are covered.",
+      "source": "ASHRAE Handbook 2024, Chapter 47 - Heat Exchangers",
+      "url": "https://handbook.ashrae.org/handbooks/S24/SI/s24_ch47/s24_ch47_si.aspx",
+      "authority": "ASHRAE",
+      "accessed": "2026-12-21",
+      "support_status": "LIMITED_SUPPLEMENTARY_SUPPORT_FOR_HEAT_EXCHANGER_EXAMPLES_ONLY",
+      "limitations": "Not a general thermodynamics text or plant-specific design code. Does not support Chapter 147, whose actual title is Thermo-mechanical systems and heat engines."
+    },
+    {
+      "chapter": 85,
+      "chapter_title": "Drinking-water treatment engineering",
+      "claim_scope": "Public drinking-water requirements include legally enforceable contaminant standards/treatment techniques; WHO drinking-water guidelines provide health-based guidance.",
+      "sources": [
+        {"title": "National Primary Drinking Water Regulations", "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations", "authority": "US Environmental Protection Agency"},
+        {"title": "Guidelines for Drinking-water Quality, fourth edition incorporating addenda", "url": "https://www.who.int/publications/i/item/9789240121225", "authority": "World Health Organization"}
+      ],
+      "accessed": "2026-12-21",
+      "support_status": "GENERAL_REGULATORY_AND_HEALTH_GUIDANCE_MATCH",
+      "limitations": "Does not establish a site-specific treatment train, contaminant removal performance, process design, dosing, monitoring plan or compliance determination."
+    },
+    {
+      "chapter": 131,
+      "chapter_title": "Protection, relaying, fault analysis, and restoration",
+      "claim_scope": "Protection schemes, relay coordination, fault studies and restoration.",
+      "source": null,
+      "support_status": "UNSUPPORTED_IN_CURRENT_REGISTER",
+      "limitations": "NFPA 70E is a workplace electrical safe-work-practices standard, not a protection-relaying design reference. Current IEEE/IEC/utility standards and system-specific engineering references remain to be identified."
+    },
+    {
+      "chapter": 137,
+      "chapter_title": "Grounding, bonding, lightning, safety",
+      "claim_scope": "Electrical safe-work practices only.",
+      "source": "NFPA 70E official page",
+      "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e",
+      "authority": "National Fire Protection Association",
+      "accessed": "2026-12-21",
+      "support_status": "IDENTITY_RESOLVED_BUT_BODY_NOT_READABLE_CLAIM_SUPPORT_UNVERIFIED",
+      "limitations": "Page returned no readable body text. NFPA 70E is not a grounding-system design standard."
+    },
+    {
+      "chapter": 154,
+      "chapter_title": "Industrial safety, guarding, and hazardous energy",
+      "claim_scope": "OSHA 29 CFR 1910.147 covers control of hazardous energy during covered servicing and maintenance where unexpected energization/startup or stored-energy release could injure employees.",
+      "source": "OSHA 29 CFR 1910.147",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+      "authority": "US Occupational Safety and Health Administration",
+      "accessed": "2026-12-21",
+      "support_status": "DIRECT_REGULATORY_SCOPE_MATCH_FOR_GENERAL_LOTO_CLAIM",
+      "limitations": "The standard has exclusions and does not replace a machine-specific energy-control procedure, employer training, site hazard assessment, or applicable jurisdictional requirements."
+    }
+  ],
+  "correction_log": [
+    "The 2026-12-19 pilot incorrectly mapped NIST TN 1297 to Chapter 27, NFPA 70E to Chapter 131, and ASHRAE Chapter 47 to Chapter 147. Those mappings are withdrawn.",
+    "Corrected: NIST TN 1297 maps to Chapter 3; ASHRAE Chapter 47 is limited supplementary material for Chapter 27; NFPA 70E is workplace electrical safe-work guidance and does not validate Chapter 131 relay design or Chapter 137 grounding design.",
+    "This register is a pilot and does not constitute independent specialist validation."
+  ]
+}
