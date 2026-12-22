@@ -1,0 +1,15 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "release": "Recovery Edition 1.2.1 — QC Working Candidate",
+  "release_date": "2026-12-22",
+  "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
+  "pdf_filename": "Intelligent_Civilization_Archive_Recovery_Edition_1.2.1_QC_Working_Candidate.pdf",
+  "sha256": "3d2e646f66c7dfa5f0d76f3c4ec4be4263fd74488cae25677f6e5eac1d226c36",
+  "bytes": 398336,
+  "pages": 109,
+  "local_preservation_package": "ICA_LOCAL_PRESERVATION_2026-12-22.zip",
+  "binary_upload_status": "PENDING — current connected GitHub actions expose text/blob APIs but no file-byte handoff or release-asset upload action. This record is metadata only and is not the PDF binary.",
+  "provenance": "Historical material retains ORIGINAL, RECOVERED, RECONSTRUCTED, and EDITORIAL labels. New batches must be separately identified as NEW-AUTHORED.",
+  "specialist_validation": "NOT PERFORMED",
+  "next_batch": "012 — Thermal Engineering, Heat Transfer and Industrial Process Systems"
+}
