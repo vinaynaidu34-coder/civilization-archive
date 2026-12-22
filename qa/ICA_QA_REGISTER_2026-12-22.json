@@ -1,0 +1,39 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "assessment_date": "2026-12-22",
+  "candidate": "Recovery Edition 1.2.1 — QC Working Candidate",
+  "candidate_pages": 109,
+  "candidate_sha256": "3d2e646f66c7dfa5f0d76f3c4ec4be4263fd74488cae25677f6e5eac1d226c36",
+  "prior_candidate_1_2_sha256_actual": "9228bfe1951563f29eeff65e0e0702f521a204a3abf1b8ab86a2703d30638d21",
+  "baseline_sha256": "d9f296376f4efcd2df7f9b8aacdaebea3f94158b239c83108ab7c7b692340675",
+  "original_v0_1_sha256": "e93bb2661b2cf4f129c572948acf2685983c6911717c9ba069d685cbca228857",
+  "chapter_headings": {
+    "expected": 155,
+    "found": 155,
+    "unique": 155,
+    "missing": [],
+    "duplicates": []
+  },
+  "toc_page_reference_mismatches": 0,
+  "bookmark_count": 155,
+  "bookmark_target_mismatches": 0,
+  "facsimile_pages_identical": 7,
+  "uri_annotations": 34,
+  "unique_uri_destinations": 32,
+  "prior_qa_register_hash_mismatch_corrected": true,
+  "operational_screen": {
+    "chapters_screened": 149,
+    "positive_indicators": {
+      "practical_procedure": 90,
+      "dependencies": 48,
+      "failure_modes": 109,
+      "safety": 70,
+      "uncertainty": 48,
+      "references": 7
+    },
+    "status": "KEYWORD_TRIAGE_ONLY"
+  },
+  "publication_status": "NOT_APPROVED",
+  "batch_012_status": "ON_HOLD",
+  "independent_specialist_validation": false
+}
