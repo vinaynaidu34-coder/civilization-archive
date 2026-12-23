@@ -1,0 +1,46 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "supplemental_index_version": "0.1.0",
+  "date": "2026-12-23",
+  "baseline_index_version": "0.2.4",
+  "baseline_chapter_positions": 155,
+  "baseline_status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
+  "new_batch": {
+    "batch": "012",
+    "subject": "Thermal Engineering, Heat Transfer and Industrial Process Systems",
+    "provenance": "NEW_AUTHORED_RECONSTRUCTED",
+    "chapters": [
+      {
+        "chapter_id": "ICA-CH-156",
+        "chapter_number": 156,
+        "title": "Industrial thermal-system analysis and heat-transfer design"
+      },
+      {
+        "chapter_id": "ICA-CH-157",
+        "chapter_number": 157,
+        "title": "Heat exchangers, thermal-fluid loops, fouling and control"
+      },
+      {
+        "chapter_id": "ICA-CH-158",
+        "chapter_number": 158,
+        "title": "Steam generation, boilers, combustion and process furnaces"
+      },
+      {
+        "chapter_id": "ICA-CH-159",
+        "chapter_number": 159,
+        "title": "Waste-heat recovery, thermal storage, heat pumps and process integration"
+      }
+    ]
+  },
+  "integration_status": "SUPPLEMENTAL_ONLY_CUMULATIVE_INDEX_NOT_REWRITTEN",
+  "next_chapter": 160,
+  "open_gaps": [
+    "Batch 012 engineering review",
+    "claim-to-source mapping",
+    "code applicability",
+    "standalone PDF",
+    "cumulative PDF",
+    "checksum verification",
+    "historical source reconciliation"
+  ]
+}
