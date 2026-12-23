@@ -1,0 +1,36 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "batch": "012",
+  "title": "Thermal Engineering, Heat Transfer and Industrial Process Systems",
+  "created": "2026-12-23",
+  "chapter_range": [
+    156,
+    159
+  ],
+  "chapter_ids": [
+    "ICA-CH-156",
+    "ICA-CH-157",
+    "ICA-CH-158",
+    "ICA-CH-159"
+  ],
+  "provenance": "NEW_AUTHORED_RECONSTRUCTED",
+  "historical_recovery_claim": false,
+  "source_master": "batches/012-thermal-engineering/MASTER.md",
+  "status": "TEXT_MASTER_COMMITTED_PDF_AND_CUMULATIVE_INTEGRATION_PENDING",
+  "baseline_edition": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "baseline_publication_approved": false,
+  "independent_specialist_validation": false,
+  "review_required": [
+    "engineering calculations",
+    "claim-to-source mapping",
+    "jurisdictional code applicability",
+    "process safety",
+    "editorial completeness"
+  ],
+  "revisions": [
+    {
+      "date": "2026-12-23",
+      "change": "Initial new-authored Batch 012 draft"
+    }
+  ]
+}
