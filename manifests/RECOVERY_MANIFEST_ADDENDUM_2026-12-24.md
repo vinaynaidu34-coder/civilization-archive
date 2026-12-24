@@ -1,0 +1,17 @@
+# Recovery Manifest Addendum — 2026-12-24
+- Historical baseline: Recovery Edition 1.2.1, PROVISIONAL QC WORKING CANDIDATE; not publication-approved.
+- New-authored batch: 013, Chapters 160–163, Computing Infrastructure, Networks and Cyber-Physical Systems.
+- Provenance: NEW_AUTHORED; no historical recovery claim.
+- Canonical master: batches/013-computing-infrastructure/MASTER.md
+- Metadata: batches/013-computing-infrastructure/metadata.json
+- Source register: batches/013-computing-infrastructure/SOURCE_REGISTER.md
+- QA report: batches/013-computing-infrastructure/PRODUCTION_QA_REPORT_2026-12-24.md
+- Supplemental index: indexes/BATCH_013_SUPPLEMENTAL_INDEX.json
+- Historical editions, source artifacts and indexes: not overwritten.
+- Standalone PDF: not generated.
+- Cumulative PDF: not generated or verified.
+- SHA-256: not generated; no checksum is asserted.
+- Binary PDF upload: PENDING; no PDF binary uploaded in this run.
+- Historical open gaps: chapters 7–50 and 95–125 require source reconciliation; chapters 51–94 require semantic/technical validation; chapters 126–155 require upstream artifact inspection; claim-level mapping and safety/operational audit remain incomplete; independent specialist review not performed.
+- Batch 013 open gaps: claim-level technical mapping, independent specialist review, PDF production/validation, cumulative integration.
+- Next planned sequence: Batch 014 — Communications, Timing and Information Infrastructure; then Batch 015 — Logistics, Supply Chains and Industrial Organization; Batch 016 — Medicine, Clinical Systems and Public Health Delivery.
