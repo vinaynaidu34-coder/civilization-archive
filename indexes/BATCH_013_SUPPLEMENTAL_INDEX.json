@@ -1,0 +1,43 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "supplemental_index_version": "0.1.0",
+  "generated_date": "2026-12-24",
+  "baseline_edition": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "baseline_chapter_positions": 155,
+  "new_authored_batch": "013",
+  "entries": [
+    {
+      "chapter_id": "ICA-CH-160",
+      "chapter_number": 160,
+      "title": "Computing architecture, processors, memory and storage",
+      "batch": "013",
+      "provenance": "NEW_AUTHORED",
+      "technical_review": "PENDING"
+    },
+    {
+      "chapter_id": "ICA-CH-161",
+      "chapter_number": 161,
+      "title": "Operating systems, virtualization, distributed computing and cloud platforms",
+      "batch": "013",
+      "provenance": "NEW_AUTHORED",
+      "technical_review": "PENDING"
+    },
+    {
+      "chapter_id": "ICA-CH-162",
+      "chapter_number": 162,
+      "title": "Networks, Internet protocols, routing and resilient connectivity",
+      "batch": "013",
+      "provenance": "NEW_AUTHORED",
+      "technical_review": "PENDING"
+    },
+    {
+      "chapter_id": "ICA-CH-163",
+      "chapter_number": 163,
+      "title": "Cyber-physical systems, embedded control, industrial IoT and OT security",
+      "batch": "013",
+      "provenance": "NEW_AUTHORED",
+      "technical_review": "PENDING"
+    }
+  ],
+  "integration_note": "Supplemental index only. Historical MASTER_INDEX.json v0.2.4 remains unchanged; no claim that cumulative historical publication has been updated."
+}
