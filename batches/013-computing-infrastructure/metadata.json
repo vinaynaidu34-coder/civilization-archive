@@ -1,0 +1,40 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "batch": "013",
+  "title": "Computing Infrastructure, Networks and Cyber-Physical Systems",
+  "generated_date": "2026-12-24",
+  "chapters": [
+    160,
+    161,
+    162,
+    163
+  ],
+  "chapter_ids": [
+    "ICA-CH-160",
+    "ICA-CH-161",
+    "ICA-CH-162",
+    "ICA-CH-163"
+  ],
+  "provenance": "NEW_AUTHORED",
+  "historical_recovery_claim": false,
+  "baseline_edition": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "status": "TEXT_MASTER_COMMITTED; PDF_AND_CUMULATIVE_INTEGRATION_PENDING",
+  "source_register": "batches/013-computing-infrastructure/SOURCE_REGISTER.md",
+  "master": "batches/013-computing-infrastructure/MASTER.md",
+  "validation": {
+    "sequence": "checked against established batch sequence",
+    "technical_review": "pending",
+    "claim_source_mapping": "partial",
+    "pdf": "not generated",
+    "pdf_reopen_and_text_extraction": "not performed",
+    "sha256": "not generated",
+    "cumulative_pdf": "not generated",
+    "binary_upload": "pending"
+  },
+  "revision_history": [
+    {
+      "date": "2026-12-24",
+      "change": "Initial new-authored master for chapters 160–163; text only; no historical recovery claim."
+    }
+  ]
+}
