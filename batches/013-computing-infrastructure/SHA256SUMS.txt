@@ -1,0 +1,12 @@
+# SHA-256 status — Batch 013 — 2026-12-24
+
+No SHA-256 digest is asserted in this record.
+
+- MASTER.md: digest not computed in this run.
+- metadata.json: digest not computed in this run.
+- SOURCE_REGISTER.md: digest not computed in this run.
+- PRODUCTION_QA_REPORT_2026-12-24.md: digest not computed in this run.
+- Standalone PDF: not generated; digest pending.
+- Cumulative PDF: not generated; digest pending.
+
+GitHub commit/blob identifiers are version-control identifiers, not substitutes for file SHA-256 checksums.
