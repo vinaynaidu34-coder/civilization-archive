@@ -12,5 +12,8 @@
 | S08 | CISA | Critical Infrastructure Security and Resilience resources | Current portal | 167 |
 | S09 | FEMA | Continuity Guidance Circular | 2024 | 167 |
 | S10 | ITU-T | Recommendations catalogue | Live catalogue | 164–166 |
+| S11 | IETF | RFC 10030 — NTP over PTP | 2026 | 166 |
 
-URLs and source-use caveats are recorded in the local full master. Source currency, errata, jurisdiction and applicability require reviewer confirmation. Source presence is not proof that every claim has been validated.
+Current research check on 2026-12-25 identified RFC 10030, published in 2026, as recent guidance on NTP carried over PTP, and IEEE 1588h-2026 amendment information. Verify the final standard status, errata, profile and procurement applicability at point of use. URLs: https://www.rfc-editor.org/rfc/rfc10030.html ; https://standards.ieee.org/ieee/1588h/11767/
+
+Source currency, jurisdiction, errata and applicability require reviewer confirmation. Source presence is not proof that every claim has been independently validated.
