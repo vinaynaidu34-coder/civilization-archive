@@ -1,0 +1,39 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "batch": "014",
+  "title": "Communications, Timing and Information Infrastructure",
+  "production_date": "2026-12-25",
+  "chapter_range": [
+    164,
+    167
+  ],
+  "provenance": "NEW_AUTHORED",
+  "baseline": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "status": "DRAFT_FOR_TECHNICAL_REVIEW",
+  "historical_recovery_claim": false,
+  "chapters": [
+    {
+      "number": 164,
+      "title": "Communications systems: media, channels, modulation and link budgets"
+    },
+    {
+      "number": 165,
+      "title": "Network topology, routing, resilience and service quality"
+    },
+    {
+      "number": 166,
+      "title": "Time distribution, synchronization and traceability"
+    },
+    {
+      "number": 167,
+      "title": "Information continuity, emergency communications and resilient public infrastructure"
+    }
+  ],
+  "qa": {
+    "independent_specialist_review": "not performed",
+    "claim_level_source_mapping": "partial",
+    "standalone_pdf": "generated and locally validated",
+    "cumulative_pdf": "partial assembly; Batch 012 and 013 text masters not integrated",
+    "github_binary_pdf": "pending"
+  }
+}
