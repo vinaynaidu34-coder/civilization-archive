@@ -1,0 +1,43 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "supplemental_index_version": "0.1.0",
+  "generated_date": "2026-12-25",
+  "baseline_edition": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "baseline_chapter_positions": 155,
+  "new_authored_batch": "014",
+  "entries": [
+    {
+      "chapter_id": "ICA-CH-164",
+      "chapter_number": 164,
+      "title": "Communications systems: media, channels, modulation and link budgets",
+      "batch": "014",
+      "provenance": "NEW_AUTHORED",
+      "technical_review": "PENDING"
+    },
+    {
+      "chapter_id": "ICA-CH-165",
+      "chapter_number": 165,
+      "title": "Network topology, routing, resilience and service quality",
+      "batch": "014",
+      "provenance": "NEW_AUTHORED",
+      "technical_review": "PENDING"
+    },
+    {
+      "chapter_id": "ICA-CH-166",
+      "chapter_number": 166,
+      "title": "Time distribution, synchronization and traceability",
+      "batch": "014",
+      "provenance": "NEW_AUTHORED",
+      "technical_review": "PENDING"
+    },
+    {
+      "chapter_id": "ICA-CH-167",
+      "chapter_number": 167,
+      "title": "Information continuity, emergency communications and resilient public infrastructure",
+      "batch": "014",
+      "provenance": "NEW_AUTHORED",
+      "technical_review": "PENDING"
+    }
+  ],
+  "integration_note": "Supplemental index only. Historical index unchanged. Current cumulative working assembly is partial and does not yet include Batch 012/013 masters."
+}
