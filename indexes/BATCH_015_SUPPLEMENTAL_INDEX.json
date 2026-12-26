@@ -1,0 +1,29 @@
+{
+  "batch_id": "ICA-B015",
+  "production_date": "2026-12-26",
+  "provenance": "NEW_AUTHORED",
+  "chapters": [
+    {
+      "chapter": 168,
+      "title": "Logistics networks, facilities and flow design",
+      "status": "text_draft"
+    },
+    {
+      "chapter": 169,
+      "title": "Demand planning, inventory, procurement and production coordination",
+      "status": "text_draft"
+    },
+    {
+      "chapter": 170,
+      "title": "Freight transport, trade corridors and border operations",
+      "status": "text_draft"
+    },
+    {
+      "chapter": 171,
+      "title": "Supply-chain governance, resilience, sustainability and industrial organization",
+      "status": "text_draft"
+    }
+  ],
+  "cumulative_index_integration": "PENDING",
+  "historical_chapters_1_155_unchanged": true
+}
