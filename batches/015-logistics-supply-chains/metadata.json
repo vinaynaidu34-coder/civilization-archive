@@ -1,0 +1,26 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "batch_id": "ICA-B015",
+  "batch_number": 15,
+  "title": "Logistics, Supply Chains and Industrial Organization",
+  "production_date": "2026-12-26",
+  "chapters": [
+    168,
+    169,
+    170,
+    171
+  ],
+  "provenance": "NEW_AUTHORED",
+  "historical_recovery": false,
+  "status": "TEXT_MASTER_COMMITTED; PDF_AND_CUMULATIVE_PUBLICATION_PENDING",
+  "baseline": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "supersedes": null,
+  "previous_editions_immutable": true,
+  "source_register": "batches/015-logistics-supply-chains/SOURCE_REGISTER.md",
+  "qa": "batches/015-logistics-supply-chains/PRODUCTION_QA_REPORT_2026-12-26.md",
+  "notes": [
+    "New-authored material; not recovered historical text.",
+    "No PDF generated in this run; no checksum claimed.",
+    "Historical audit remains open."
+  ]
+}
