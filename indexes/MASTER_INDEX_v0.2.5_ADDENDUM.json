@@ -1,0 +1,64 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "index_version": "0.2.5-addendum",
+  "generated_date": "2026-12-27",
+  "baseline_index_immutable": "indexes/MASTER_INDEX.json (v0.2.4; historical chapters 1–155)",
+  "baseline_edition": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "historical_publication_approved": false,
+  "new_authored_batches": [
+    {
+      "batch": "012",
+      "title": "Thermal Engineering, Heat Transfer and Industrial Process Systems",
+      "chapters": [
+        156,
+        159
+      ],
+      "status": "text master committed; standalone and cumulative PDF pending"
+    },
+    {
+      "batch": "013",
+      "title": "Computing Infrastructure, Networks and Cyber-Physical Systems",
+      "chapters": [
+        160,
+        163
+      ],
+      "status": "text master committed; standalone and cumulative PDF pending"
+    },
+    {
+      "batch": "014",
+      "title": "Communications, Timing and Information Infrastructure",
+      "chapters": [
+        164,
+        167
+      ],
+      "status": "text master and metadata exist; standalone PDF reported locally validated; GitHub binary path not found in tested locations; cumulative integration incomplete"
+    },
+    {
+      "batch": "015",
+      "title": "Logistics, Supply Chains and Industrial Organization",
+      "chapters": [
+        168,
+        171
+      ],
+      "status": "text master committed; PDF pending"
+    },
+    {
+      "batch": "016",
+      "title": "Medicine, Clinical Systems and Public Health Delivery",
+      "chapters": [
+        172,
+        175
+      ],
+      "status": "text master and records committed; PDF pending"
+    }
+  ],
+  "cumulative_index_integration": "ADDITIVE CHECKPOINT ONLY — authoritative v0.2.4 not modified",
+  "historical_acceptance_gates_open": [
+    "source reconciliation",
+    "semantic and technical validation",
+    "claim-level citations",
+    "safety and operational completeness",
+    "independent specialist review"
+  ],
+  "pdf_binary_status": "PENDING FOR BATCH 016; prior binary paths require repository-tree inventory"
+}
