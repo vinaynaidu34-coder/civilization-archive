@@ -1,0 +1,29 @@
+{
+  "batch_id": "ICA-B016",
+  "production_date": "2026-12-27",
+  "provenance": "NEW_AUTHORED",
+  "chapters": [
+    {
+      "chapter": 172,
+      "title": "Health systems architecture, governance and financing",
+      "status": "text_working_master"
+    },
+    {
+      "chapter": 173,
+      "title": "Clinical pathways, quality, patient safety and workforce",
+      "status": "text_working_master"
+    },
+    {
+      "chapter": 174,
+      "title": "Public-health surveillance, health information and evidence-to-action",
+      "status": "text_working_master"
+    },
+    {
+      "chapter": 175,
+      "title": "Preparedness, essential services and resilient public-health delivery",
+      "status": "text_working_master"
+    }
+  ],
+  "cumulative_index_integration": "PENDING",
+  "historical_chapters_1_155_unchanged": true
+}
