@@ -1,0 +1,34 @@
+{
+  "batch_id": "ICA-B017",
+  "title": "Electric Power Systems, Grids and Flexibility",
+  "production_date": "2026-12-28",
+  "chapters": [
+    {
+      "number": 176,
+      "title": "Electric-power fundamentals, generation and resource adequacy"
+    },
+    {
+      "number": 177,
+      "title": "Transmission, distribution and network constraints"
+    },
+    {
+      "number": 178,
+      "title": "Grid operation, balancing, protection and stability"
+    },
+    {
+      "number": 179,
+      "title": "Storage, demand response and distributed energy resources"
+    }
+  ],
+  "provenance": "NEW_AUTHORED",
+  "status": "TEXT_WORKING_MASTER_NOT_PUBLICATION_COMPLETE",
+  "baseline": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "prior_editions_immutable": true,
+  "standalone_pdf": "NOT_GENERATED",
+  "cumulative_pdf": "NOT_GENERATED",
+  "sha256": "PENDING_NO_PDF_BINARY",
+  "binary_upload": "PENDING_NO_PDF_BINARY",
+  "independent_specialist_review": "PENDING",
+  "claim_level_source_mapping": "PENDING",
+  "overlap_review": "Preliminary review against batches 012–016; technical overlap is scoped to electric-power systems, not thermal process systems, generic computing/OT, communications, logistics or health systems."
+}
