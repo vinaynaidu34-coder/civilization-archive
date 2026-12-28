@@ -1,0 +1,30 @@
+{
+  "batch_id": "ICA-B017",
+  "production_date": "2026-12-28",
+  "provenance": "NEW_AUTHORED",
+  "chapters": [
+    {
+      "number": 176,
+      "title": "Electric-power fundamentals, generation and resource adequacy",
+      "status": "text_working_master"
+    },
+    {
+      "number": 177,
+      "title": "Transmission, distribution and network constraints",
+      "status": "text_working_master"
+    },
+    {
+      "number": 178,
+      "title": "Grid operation, balancing, protection and stability",
+      "status": "text_working_master"
+    },
+    {
+      "number": 179,
+      "title": "Storage, demand response and distributed energy resources",
+      "status": "text_working_master"
+    }
+  ],
+  "cumulative_index_integration": "PENDING_ADDITIVE_MIGRATION",
+  "historical_chapters_1_155_unchanged": true,
+  "baseline": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE"
+}
