@@ -1,0 +1,28 @@
+{
+  "batch_id": "ICA-B018",
+  "batch_number": 18,
+  "production_date": "2026-12-29",
+  "title": "Water Systems, Urban Hydrology and Water Infrastructure",
+  "chapters": [
+    180,
+    181,
+    182,
+    183
+  ],
+  "provenance": "NEW_AUTHORED",
+  "status": "EDITABLE_WORKING_MASTER_TECHNICAL_REVIEW_PENDING_PDF_NOT_GENERATED",
+  "baseline": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "previous_batch": "ICA-B017",
+  "next_planned_chapter": 184,
+  "scope": [
+    "water resources and source-to-tap systems",
+    "watersheds and urban drainage",
+    "wastewater treatment and reuse",
+    "water governance finance and resilience"
+  ],
+  "non_overwrite": true,
+  "historical_recovery_status": "OPEN_NOT_PUBLICATION_APPROVED",
+  "technical_review": "Independent specialist review pending",
+  "pdf_status": "NOT_GENERATED",
+  "binary_upload_status": "PENDING"
+}
