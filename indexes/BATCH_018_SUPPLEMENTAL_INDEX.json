@@ -1,0 +1,32 @@
+{
+  "version": "BATCH_018_SUPPLEMENTAL_INDEX_2026-12-29",
+  "status": "ADDITIVE_CHECKPOINT_NOT_CANONICAL_MASTER_INDEX_REPLACEMENT",
+  "entries": [
+    {
+      "chapter": 180,
+      "title": "Water resources, source-to-tap systems and service reliability",
+      "batch": "ICA-B018",
+      "provenance": "NEW_AUTHORED"
+    },
+    {
+      "chapter": 181,
+      "title": "Watersheds, urban drainage, floods and stormwater",
+      "batch": "ICA-B018",
+      "provenance": "NEW_AUTHORED"
+    },
+    {
+      "chapter": 182,
+      "title": "Wastewater collection, treatment, reuse and resource recovery",
+      "batch": "ICA-B018",
+      "provenance": "NEW_AUTHORED"
+    },
+    {
+      "chapter": 183,
+      "title": "Water governance, finance, resilience and basin cooperation",
+      "batch": "ICA-B018",
+      "provenance": "NEW_AUTHORED"
+    }
+  ],
+  "next_chapter": 184,
+  "historical_baseline": "Recovery Edition 1.2.1 remains provisional; 155 historical chapter positions unchanged."
+}
