@@ -1,0 +1,45 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "assessment_date": "2026-12-29",
+  "baseline": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "baseline_pdf": {
+    "filename": "Intelligent_Civilization_Archive_Recovery_Edition_1.2.1_QC_Working_Candidate.pdf",
+    "sha256": "3d2e646f66c7dfa5f0d76f3c4ec4be4263fd74488cae25677f6e5eac1d226c36",
+    "bytes": 397597,
+    "pages": 109,
+    "text_extraction_bytes": 283893,
+    "reopened": true
+  },
+  "cumulative_pdf": {
+    "status": "NOT_GENERATED",
+    "reason": "Full GitHub master files not transferred into local PDF build runtime; Batch 014 master unavailable."
+  },
+  "standalone_batch_pdfs": {
+    "status": "NOT_GENERATED",
+    "batches": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  "binary_upload": {
+    "status": "PENDING",
+    "uploaded": false
+  },
+  "batch_master_status": {
+    "012": "available",
+    "013": "available",
+    "014": "missing at verified repository path",
+    "015": "available",
+    "016": "available",
+    "017": "available",
+    "018": "available"
+  },
+  "publication_status": "NOT_APPROVED",
+  "recovery_status": "PROVISIONAL QC WORKING CANDIDATE",
+  "next_gate": "Do not begin Batch 019 until cumulative assembly attempt and blockers are documented."
+}
