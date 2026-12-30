@@ -1,0 +1,21 @@
+{
+  "archive":"Intelligent Civilization Archive",
+  "batch_id":"ICA-B019",
+  "batch_number":"019",
+  "title":"Agrifood Systems, Soil Ecology, Crop Production and Nutrition Security",
+  "chapters":[184,185,186,187],
+  "production_date":"2026-12-30",
+  "provenance":"NEW_AUTHORED",
+  "status":"STANDALONE_PDF_GENERATED_LOCAL_QA_PASSED_SPECIALIST_REVIEW_PENDING",
+  "baseline_edition":"Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "does_not_modify_historical_baseline":true,
+  "master_file":"BATCH_019_MASTER_v1.0.md",
+  "pdf_file":"BATCH_019_v1.0_2026-12-30.pdf",
+  "pdf_sha256":"55888e3bedb4c7c1012a7c3ad36abc3b7ca550880cd74089de966525d6f7c9bf",
+  "pdf_page_count":10,
+  "pdf_bytes":31383,
+  "text_extracted_characters":32419,
+  "validation":{"reopened":true,"page_count_checked":true,"text_extraction_checked":true,"chapters_184_and_187_found":true,"sha256_verified":true,"visual_review":"PENDING","specialist_review":"PENDING","claim_level_source_mapping":"PENDING"},
+  "cumulative_pdf":"NOT_GENERATED",
+  "revision":"1.0"
+}
