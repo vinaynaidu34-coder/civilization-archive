@@ -1,0 +1,64 @@
+[
+  {
+    "batch": "012",
+    "chapters": "156–159",
+    "provenance": "NEW_AUTHORED",
+    "source": "batches/012-thermal-engineering/MASTER.md",
+    "git_blob_sha": "9d7ed6e9071f51efac2dc535c4df5c5640ee6280",
+    "source_status": "available",
+    "standalone_pdf": "not_generated"
+  },
+  {
+    "batch": "013",
+    "chapters": "160–163",
+    "provenance": "NEW_AUTHORED",
+    "source": "batches/013-computing-infrastructure/MASTER.md",
+    "git_blob_sha": "58c83f53e2b3dbdf1ac4909e62dee4ca9680fe41",
+    "source_status": "available",
+    "standalone_pdf": "not_generated"
+  },
+  {
+    "batch": "014",
+    "chapters": "164–167",
+    "provenance": "unverified",
+    "source": "batches/014-communications-timing/MASTER.md",
+    "source_status": "missing_http_404",
+    "standalone_pdf": "not_generated"
+  },
+  {
+    "batch": "015",
+    "chapters": "168–171",
+    "provenance": "NEW_AUTHORED",
+    "source": "batches/015-logistics-supply-chains/MASTER.md",
+    "git_blob_sha": "2b161014dfd309333f751c0336a5f42746ab4847",
+    "source_status": "available",
+    "standalone_pdf": "not_generated"
+  },
+  {
+    "batch": "016",
+    "chapters": "172–175",
+    "provenance": "NEW_AUTHORED",
+    "source": "batches/016-medicine-clinical-public-health/MASTER.md",
+    "git_blob_sha": "34e85d22202490a43b95c5ad6bdebf9c23ce7f35",
+    "source_status": "available",
+    "standalone_pdf": "not_generated"
+  },
+  {
+    "batch": "017",
+    "chapters": "176–179",
+    "provenance": "NEW_AUTHORED",
+    "source": "batches/017-electric-power-systems/MASTER.md",
+    "git_blob_sha": "93e2f5e595200794664506316a5e8578fe65446a",
+    "source_status": "available",
+    "standalone_pdf": "not_generated"
+  },
+  {
+    "batch": "018",
+    "chapters": "180–183",
+    "provenance": "NEW_AUTHORED",
+    "source": "batches/018-water-systems/MASTER.md",
+    "git_blob_sha": "3937b82a71c1ab257b7a1e907d6ef16ee92d8491",
+    "source_status": "available",
+    "standalone_pdf": "not_generated"
+  }
+]
