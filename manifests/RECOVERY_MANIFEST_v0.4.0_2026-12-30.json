@@ -1,0 +1,125 @@
+{
+  "archive": "Intelligent Civilization Archive",
+  "manifest_version": "0.4.0",
+  "generated_date": "2026-12-30",
+  "baseline": {
+    "edition": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+    "status": "PROVISIONAL_NOT_PUBLICATION_APPROVED",
+    "historical_chapter_positions": 155,
+    "immutable": true,
+    "acceptance_gates_remaining": [
+      "Historical source reconciliation for reconstructed chapters",
+      "Chapter-level provenance and editorial delta mapping",
+      "Claim-level technical source mapping",
+      "Safety, dependencies, procedures, failure modes and uncertainty audit",
+      "Independent specialist validation",
+      "Full visual and editorial QA"
+    ]
+  },
+  "new_authored_batches": [
+    {
+      "batch": "012",
+      "chapters": [
+        156,
+        159
+      ],
+      "title": "Thermal Engineering, Heat Transfer and Industrial Process Systems",
+      "source_master": "present",
+      "pdf": "pending"
+    },
+    {
+      "batch": "013",
+      "chapters": [
+        160,
+        163
+      ],
+      "title": "Computing Infrastructure, Networks and Cyber-Physical Systems",
+      "source_master": "present",
+      "pdf": "pending"
+    },
+    {
+      "batch": "014",
+      "chapters": [
+        164,
+        167
+      ],
+      "title": "Communications, Timing and Information Infrastructure",
+      "source_master": "missing_from_repo_path",
+      "standalone_pdf": "generated_and_validated_per_2026-12-25-report",
+      "cumulative_integration": "blocked"
+    },
+    {
+      "batch": "015",
+      "chapters": [
+        168,
+        171
+      ],
+      "title": "Logistics, Supply Chains and Industrial Organization",
+      "source_master": "present",
+      "pdf": "pending"
+    },
+    {
+      "batch": "016",
+      "chapters": [
+        172,
+        175
+      ],
+      "title": "Medicine, Clinical Systems and Public Health Delivery",
+      "source_master": "present",
+      "pdf": "pending"
+    },
+    {
+      "batch": "017",
+      "chapters": [
+        176,
+        179
+      ],
+      "title": "Electric Power Systems, Grids and Flexibility",
+      "source_master": "present",
+      "pdf": "pending"
+    },
+    {
+      "batch": "018",
+      "chapters": [
+        180,
+        183
+      ],
+      "title": "Water Systems, Urban Hydrology and Water Infrastructure",
+      "source_master": "present",
+      "pdf": "pending"
+    },
+    {
+      "batch": "019",
+      "chapters": [
+        184,
+        187
+      ],
+      "title": "Agrifood Systems, Soil Ecology, Crop Production and Nutrition Security",
+      "provenance": "NEW_AUTHORED",
+      "source_master": "committed",
+      "standalone_pdf": "local_and_library_copy_verified",
+      "pdf_sha256": "55888e3bedb4c7c1012a7c3ad36abc3b7ca550880cd74089de966525d6f7c9bf",
+      "pages": 10,
+      "specialist_review": "pending",
+      "visual_review": "sampled_pages_1_and_10_only"
+    }
+  ],
+  "binary_publication": {
+    "github_pdf": "PENDING_ACTUAL_BINARY_TRANSFER_AND_FETCH_BACK_VERIFICATION",
+    "checksum_or_pointer_is_not_a_binary_upload": true
+  },
+  "cumulative": {
+    "latest_complete_cumulative_pdf": "none_created_for_batches_012_to_019",
+    "status": "BLOCKED_PENDING_BATCH_014_SOURCE_MASTER_AND_BATCH_PDF_COMPLETION",
+    "prior_cumulative_editions": "immutable"
+  },
+  "next_batch": "020",
+  "next_priorities": [
+    "Recover original Batch 014 editable master without reconstruction from metadata",
+    "Generate and validate standalone PDFs for batches 012, 013, 015, 016, 017 and 018",
+    "Recover Batch 014 standalone PDF binary from its verified source location",
+    "Create a new cumulative edition only after source completeness and validation",
+    "Complete Batch 019 visual review, claim mapping and specialist review",
+    "Continue historical recovery audit in parallel"
+  ]
+}
