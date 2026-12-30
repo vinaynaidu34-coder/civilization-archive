@@ -1,0 +1,19 @@
+{
+ "archive":"Intelligent Civilization Archive",
+ "index_type":"additive_new_authored_batch_index",
+ "generated_date":"2026-12-30",
+ "historical_baseline_chapters":155,
+ "baseline_status":"PROVISIONAL_NOT_PUBLICATION_APPROVED",
+ "new_authored_batches":[
+  {"batch":"012","chapters":"156-159","title":"Thermal Engineering, Heat Transfer and Industrial Process Systems","status":"TEXT_MASTER_PRESENT_PDF_PENDING"},
+  {"batch":"013","chapters":"160-163","title":"Computing Infrastructure, Networks and Cyber-Physical Systems","status":"TEXT_MASTER_PRESENT_PDF_PENDING"},
+  {"batch":"014","chapters":"164-167","title":"Communications and Timing Systems","status":"MASTER_MISSING_FROM_REPOSITORY_PATH; metadata/source register and PDF QA artifacts exist"},
+  {"batch":"015","chapters":"168-171","title":"Logistics, Supply Chains and Industrial Organization","status":"TEXT_MASTER_PRESENT_PDF_PENDING"},
+  {"batch":"016","chapters":"172-175","title":"Medicine, Clinical Systems and Public Health Delivery","status":"TEXT_MASTER_PRESENT_PDF_PENDING"},
+  {"batch":"017","chapters":"176-179","title":"Electric Power Systems, Grids and Flexibility","status":"TEXT_MASTER_PRESENT_PDF_PENDING"},
+  {"batch":"018","chapters":"180-183","title":"Water Systems, Urban Hydrology and Water Infrastructure","status":"TEXT_MASTER_PRESENT_PDF_PENDING"},
+  {"batch":"019","chapters":"184-187","title":"Agrifood Systems, Soil Ecology, Crop Production and Nutrition Security","status":"NEW_AUTHORED; standalone PDF locally generated and text/page/checksum validation passed; specialist and visual review pending"}
+ ],
+ "next_batch":"020",
+ "provenance_rule":"Batches 012 onward are new-authored supplements, not recovered historical chapters."
+}
