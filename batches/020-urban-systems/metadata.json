@@ -1,0 +1,42 @@
+{
+  "batch_id": "ICA-B020",
+  "version": "1.0",
+  "production_date": "2026-12-31",
+  "chapters": [
+    188,
+    189,
+    190,
+    191
+  ],
+  "title": "Urban Systems, Built Environment, Mobility and Municipal Resilience",
+  "provenance": "NEW_AUTHORED",
+  "baseline": "Recovery Edition 1.2.1 — PROVISIONAL QC WORKING CANDIDATE",
+  "standalone_pdf": {
+    "local_file": "BATCH_020_v1.0_2026-12-31.pdf",
+    "pages": 11,
+    "sha256": "5f3aef703bd4b8c79f64f04e66c8d8437284035ab52536d66e59d81522076851",
+    "local_validation": "PDF reopened; text extracted; chapter headings and end matter found; sampled pages 1 and 11 visually inspected",
+    "github_binary_upload": "PENDING"
+  },
+  "cumulative_pdf": "NOT_GENERATED: Batch 014 master missing and Batches 012–018 standalone PDF set not yet validated",
+  "review_status": {
+    "technical": "pending",
+    "specialist": "pending",
+    "full_visual": "pending"
+  },
+  "sources": [
+    "UN-Habitat World Cities Report 2026",
+    "UN-Habitat SDG 11 Global Report 2026",
+    "IPCC AR6 Synthesis Report 2023",
+    "IPCC AR6 WGIII Chapter 8 2022",
+    "IPCC AR6 WGII Chapter 6 2022",
+    "IEA Special Report on Buildings Efficiency 2026",
+    "IEA Energy Efficiency 2025 Buildings 2025",
+    "UN DESA SDG 11"
+  ],
+  "limitations": [
+    "Simplified educational equations are not engineering design specifications.",
+    "Local code and licensed professional review required.",
+    "Claim-level source mapping and independent specialist review pending."
+  ]
+}
