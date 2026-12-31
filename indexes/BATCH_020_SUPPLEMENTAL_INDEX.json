@@ -1,0 +1,34 @@
+{
+  "batch_id": "ICA-B020",
+  "version": "1.0",
+  "provenance": "NEW_AUTHORED",
+  "chapters": [
+    {
+      "number": 188,
+      "title": "Urban Form, Land Use, Housing and Spatial Systems"
+    },
+    {
+      "number": 189,
+      "title": "Building Science, Energy, Materials and Indoor Environmental Quality"
+    },
+    {
+      "number": 190,
+      "title": "Urban Mobility, Public Space and Network Operations"
+    },
+    {
+      "number": 191,
+      "title": "Municipal Infrastructure, Circular Materials, Climate Adaptation and Resilience"
+    }
+  ],
+  "topic_overlap_check": {
+    "batch_016": "Medicine, Clinical Systems and Public Health Delivery — distinct",
+    "batch_019": "Agrifood Systems, Soil Ecology, Crop Production and Nutrition Security — distinct"
+  },
+  "pdf_local": {
+    "pages": 11,
+    "sha256": "5f3aef703bd4b8c79f64f04e66c8d8437284035ab52536d66e59d81522076851"
+  },
+  "pdf_github_binary": "PENDING",
+  "cumulative_pdf": "NOT_GENERATED",
+  "review": "Technical, specialist and full visual review pending"
+}
