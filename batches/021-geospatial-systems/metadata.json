@@ -1,0 +1,22 @@
+{
+  "batch_id": "ICA-B021",
+  "chapters": [
+    192,
+    193,
+    194,
+    195
+  ],
+  "title": "Geospatial Systems, Earth Observation, Remote Sensing and Spatial Intelligence",
+  "production_date": "2027-01-01",
+  "provenance": "NEW_AUTHORED",
+  "version": "1.0",
+  "standalone_pdf": "BATCH_021_v1.0_2027-01-01.pdf",
+  "pdf_sha256": "d4ab350b6e1f5928380e53569d6078230c7be3d758a0c582c0a89a0eaabe6aed",
+  "pdf_pages": 9,
+  "text_extraction": "PASS",
+  "visual_inspection": "PENDING",
+  "specialist_review": "PENDING",
+  "cumulative_pdf": "NOT_GENERATED",
+  "master_transfer": "PENDING",
+  "library_upload": "THROTTLED"
+}
