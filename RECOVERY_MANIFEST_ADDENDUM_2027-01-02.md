@@ -1,0 +1,14 @@
+# Recovery Manifest Addendum — 2027-01-02
+- Batch: ICA-B022, Chapters 196–199.
+- Provenance: NEW_AUTHORED; not recovered historical text.
+- Editable master: BATCH_022_MASTER_v1.0.md.
+- Standalone PDF: BATCH_022_v1.0_2027-01-02.pdf.
+- Metadata: BATCH_022_METADATA_v1.0.json.
+- Source register: BATCH_022_SOURCE_REGISTER_v1.0.md.
+- QA: BATCH_022_PDF_QA_v1.0.json.
+- Checksums: BATCH_022_SHA256SUMS_v1.0.txt.
+- PDF reopened and text-extracted; chapter-heading checks passed; SHA-256 recomputed.
+- Visual inspection and specialist review pending.
+- Cumulative PDF not generated: Batch 014 master remains missing and complete historical source assembly is not verified.
+- Recovery Edition 1.2.1 remains PROVISIONAL QC WORKING CANDIDATE.
+- No prior edition or cumulative file overwritten.
