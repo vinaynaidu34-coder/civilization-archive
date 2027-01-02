@@ -1,0 +1,16 @@
+{
+  "batch_id": "ICA-B022",
+  "date": "2027-01-02",
+  "pdf": "BATCH_022_v1.0_2027-01-02.pdf",
+  "page_count": 9,
+  "text_characters": 33924,
+  "reopened": true,
+  "text_extraction": "PASS",
+  "chapter_heading_checks": "PASS",
+  "checksum_algorithm": "SHA-256",
+  "sha256": "c8728474c3d654df03753fdf1e1281a91dcb62c53fe8bf1ea4e614d207d7981d",
+  "visual_inspection": "NOT_PERFORMED",
+  "independent_technical_review": "PENDING",
+  "cumulative_pdf": "NOT_GENERATED",
+  "limitations": "Automated structural/text checks only; not specialist, visual or operational approval."
+}
